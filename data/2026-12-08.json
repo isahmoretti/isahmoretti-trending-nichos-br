@@ -1,0 +1,3924 @@
+{
+  "date": "2026-12-08",
+  "collected_at": "2026-12-08T21:37:25.748496",
+  "nichos": {
+    "quintal": {
+      "label": "Quintal e Área Externa",
+      "prioridade": true,
+      "google_trends": {
+        "trending": [],
+        "related_top": [
+          {
+            "termo": "pergolado de bambu",
+            "valor": 7,
+            "base": "pergolado"
+          },
+          {
+            "termo": "pergolado garagem",
+            "valor": 13,
+            "base": "pergolado"
+          },
+          {
+            "termo": "móveis área externa",
+            "valor": 14,
+            "base": "área externa"
+          },
+          {
+            "termo": "toldo para área externa",
+            "valor": 12,
+            "base": "área externa"
+          },
+          {
+            "termo": "poltrona área externa",
+            "valor": 11,
+            "base": "área externa"
+          },
+          {
+            "termo": "luminária para área externa",
+            "valor": 9,
+            "base": "área externa"
+          },
+          {
+            "termo": "cerâmica para área externa",
+            "valor": 9,
+            "base": "área externa"
+          },
+          {
+            "termo": "cobertura de acrílico para área externa",
+            "valor": 2,
+            "base": "área externa"
+          },
+          {
+            "termo": "vaso de planta grande para área externa",
+            "valor": 2,
+            "base": "área externa"
+          },
+          {
+            "termo": "gazebo de praia",
+            "valor": 13,
+            "base": "gazebo"
+          },
+          {
+            "termo": "tenda gazebo mor",
+            "valor": 10,
+            "base": "gazebo"
+          },
+          {
+            "termo": "barraca gazebo 3x3",
+            "valor": 7,
+            "base": "gazebo"
+          },
+          {
+            "termo": "barraca para gazebo",
+            "valor": 7,
+            "base": "gazebo"
+          },
+          {
+            "termo": "gazebo tenda",
+            "valor": 99,
+            "base": "gazebo"
+          },
+          {
+            "termo": "área gourmet pequena",
+            "valor": 27,
+            "base": "área gourmet"
+          },
+          {
+            "termo": "área gourmet no quintal",
+            "valor": 5,
+            "base": "área gourmet"
+          },
+          {
+            "termo": "casa pequena com piscina",
+            "valor": 51,
+            "base": "piscina pequena"
+          },
+          {
+            "termo": "piscina retangular pequena",
+            "valor": 13,
+            "base": "piscina pequena"
+          },
+          {
+            "termo": "empresa de paisagismo",
+            "valor": 22,
+            "base": "paisagismo"
+          },
+          {
+            "termo": "paisagismo campinas",
+            "valor": 9,
+            "base": "paisagismo"
+          },
+          {
+            "termo": "deck de piscina de madeira",
+            "valor": 100,
+            "base": "deck de madeira"
+          },
+          {
+            "termo": "deck de madeira plastica",
+            "valor": 28,
+            "base": "deck de madeira"
+          },
+          {
+            "termo": "piscina de fibra com deck de madeira",
+            "valor": 5,
+            "base": "deck de madeira"
+          },
+          {
+            "termo": "grade para jardim vertical",
+            "valor": 9,
+            "base": "jardim vertical"
+          },
+          {
+            "termo": "piso imitando pedra para área externa",
+            "valor": 8,
+            "base": "piso para área externa"
+          }
+        ],
+        "related_rising": [
+          {
+            "termo": "telha transparente para pergolado",
+            "valor": "50",
+            "base": "pergolado"
+          },
+          {
+            "termo": "pergolado leroy merlin",
+            "valor": "40",
+            "base": "pergolado"
+          },
+          {
+            "termo": "pergolado coberto",
+            "valor": "40",
+            "base": "pergolado"
+          },
+          {
+            "termo": "cadeiras para área externa chuva e sol",
+            "valor": "80",
+            "base": "área externa"
+          },
+          {
+            "termo": "gazebo leroy merlin",
+            "valor": "90",
+            "base": "gazebo"
+          },
+          {
+            "termo": "gazebo havan",
+            "valor": "40",
+            "base": "gazebo"
+          },
+          {
+            "termo": "gazebo automatico",
+            "valor": "40",
+            "base": "gazebo"
+          }
+        ],
+        "seeds": [
+          {
+            "termo": "pergolado",
+            "valor": 78.2
+          },
+          {
+            "termo": "área externa",
+            "valor": 75.8
+          },
+          {
+            "termo": "gazebo",
+            "valor": 54.7
+          },
+          {
+            "termo": "área gourmet",
+            "valor": 46.2
+          },
+          {
+            "termo": "piscina pequena",
+            "valor": 26.2
+          },
+          {
+            "termo": "área de lazer",
+            "valor": 23.3
+          },
+          {
+            "termo": "paisagismo",
+            "valor": 18.7
+          },
+          {
+            "termo": "deck de madeira",
+            "valor": 17.1
+          },
+          {
+            "termo": "cerca viva",
+            "valor": 14.5
+          },
+          {
+            "termo": "jardim vertical",
+            "valor": 11.0
+          },
+          {
+            "termo": "jardim pequeno",
+            "valor": 7.1
+          },
+          {
+            "termo": "trepadeiras",
+            "valor": 3.6
+          },
+          {
+            "termo": "horta no quintal",
+            "valor": 3.4
+          },
+          {
+            "termo": "quintal pequeno",
+            "valor": 2.4
+          },
+          {
+            "termo": "muro verde",
+            "valor": 1.6
+          },
+          {
+            "termo": "piso para área externa",
+            "valor": 1.6
+          },
+          {
+            "termo": "caramanchão",
+            "valor": 1.1
+          },
+          {
+            "termo": "iluminação de jardim",
+            "valor": 0.9
+          },
+          {
+            "termo": "cobertura para área externa",
+            "valor": 0.7
+          },
+          {
+            "termo": "grama para quintal",
+            "valor": 0.5
+          },
+          {
+            "termo": "churrasqueira no quintal",
+            "valor": 0.2
+          },
+          {
+            "termo": "rede no quintal",
+            "valor": 0.2
+          },
+          {
+            "termo": "plantas para área externa",
+            "valor": 0.1
+          },
+          {
+            "termo": "quintal decorado",
+            "valor": 0.0
+          },
+          {
+            "termo": "fogueira no quintal",
+            "valor": 0.0
+          }
+        ]
+      },
+      "cauda_longa": [
+        {
+          "termo": "como fazer pergolado de eucalipto tratado",
+          "base": "pergolado"
+        },
+        {
+          "termo": "como fazer cerca viva de limãozinho bravo",
+          "base": "cerca viva"
+        },
+        {
+          "termo": "como fazer cerca viva com ora pro nobis",
+          "base": "cerca viva"
+        },
+        {
+          "termo": "iluminação jardim espeto",
+          "base": "iluminação jardim"
+        },
+        {
+          "termo": "varanda em inglês",
+          "base": "varanda"
+        }
+      ],
+      "reddit": [],
+      "youtube": []
+    },
+    "atividades": {
+      "label": "Alfabetização e Ed. Infantil",
+      "prioridade": false,
+      "google_trends": {
+        "trending": [],
+        "related_top": [
+          {
+            "termo": "alfabeto completo para imprimir",
+            "valor": 24,
+            "base": "alfabeto para imprimir"
+          },
+          {
+            "termo": "alfabeto em libras para imprimir",
+            "valor": 9,
+            "base": "alfabeto para imprimir"
+          },
+          {
+            "termo": "letras do alfabeto grande para imprimir",
+            "valor": 7,
+            "base": "alfabeto para imprimir"
+          },
+          {
+            "termo": "letras do alfabeto para imprimir e recortar",
+            "valor": 6,
+            "base": "alfabeto para imprimir"
+          },
+          {
+            "termo": "alfabeto vazado para imprimir",
+            "valor": 3,
+            "base": "alfabeto para imprimir"
+          },
+          {
+            "termo": "atividade de alfabetização",
+            "valor": 68,
+            "base": "atividades de alfabetização 1 ano"
+          },
+          {
+            "termo": "atividades para 1 ano alfabetização e letramento",
+            "valor": 22,
+            "base": "atividades de alfabetização 1 ano"
+          },
+          {
+            "termo": "caligrafia cursiva para imprimir",
+            "valor": 100,
+            "base": "caligrafia para imprimir"
+          },
+          {
+            "termo": "caderno de caligrafia",
+            "valor": 42,
+            "base": "caligrafia para imprimir"
+          },
+          {
+            "termo": "folha de caligrafia para imprimir pdf",
+            "valor": 11,
+            "base": "caligrafia para imprimir"
+          },
+          {
+            "termo": "vogais coloridas para imprimir",
+            "valor": 17,
+            "base": "vogais para imprimir"
+          }
+        ],
+        "related_rising": [],
+        "seeds": [
+          {
+            "termo": "alfabeto para imprimir",
+            "valor": 48.8
+          },
+          {
+            "termo": "atividades para criança com dificuldade de aprendizagem",
+            "valor": 34.8
+          },
+          {
+            "termo": "atividades de alfabetização 1 ano",
+            "valor": 20.2
+          },
+          {
+            "termo": "brincadeiras para alfabetização",
+            "valor": 14.8
+          },
+          {
+            "termo": "caligrafia para imprimir",
+            "valor": 8.3
+          },
+          {
+            "termo": "atividades de alfabetização 2 ano",
+            "valor": 5.7
+          },
+          {
+            "termo": "sílabas para imprimir",
+            "valor": 3.5
+          },
+          {
+            "termo": "como ensinar a criança a ler em casa",
+            "valor": 3.2
+          },
+          {
+            "termo": "atividades de alfabetização 3 ano",
+            "valor": 2.8
+          },
+          {
+            "termo": "vogais para imprimir",
+            "valor": 2.8
+          },
+          {
+            "termo": "atividades de leitura para imprimir",
+            "valor": 0.9
+          },
+          {
+            "termo": "atividades de escrita para imprimir",
+            "valor": 0.1
+          },
+          {
+            "termo": "fichas de alfabetização para imprimir",
+            "valor": 0.0
+          },
+          {
+            "termo": "atividades de alfabetização para crianças com dislexia",
+            "valor": 0.0
+          },
+          {
+            "termo": "método fônico atividades para imprimir",
+            "valor": 0.0
+          },
+          {
+            "termo": "como ensinar a ler criança com dificuldade",
+            "valor": 0.0
+          },
+          {
+            "termo": "atividades de alfabetização para crianças com tdah",
+            "valor": 0.0
+          },
+          {
+            "termo": "como estimular a leitura em casa",
+            "valor": 0.0
+          },
+          {
+            "termo": "atividades de alfabetização em casa",
+            "valor": 0.0
+          },
+          {
+            "termo": "jogos de alfabetização para imprimir",
+            "valor": 0.0
+          }
+        ]
+      },
+      "cauda_longa": [
+        {
+          "termo": "atividades de alfabetização 3 ano para imprimir",
+          "base": "atividades de alfabetização 3 ano"
+        },
+        {
+          "termo": "vogais para imprimir atividades",
+          "base": "vogais para imprimir"
+        },
+        {
+          "termo": "alfabeto para imprimir completo",
+          "base": "alfabeto para imprimir"
+        }
+      ],
+      "reddit": [],
+      "youtube": []
+    },
+    "jardinagem": {
+      "label": "Jardinagem",
+      "prioridade": false,
+      "google_trends": {
+        "trending": [],
+        "related_top": [
+          {
+            "termo": "floricultura",
+            "valor": 56,
+            "base": "flores"
+          },
+          {
+            "termo": "flores desenho",
+            "valor": 14,
+            "base": "flores"
+          },
+          {
+            "termo": "pode tomar babosa",
+            "valor": 21,
+            "base": "babosa"
+          },
+          {
+            "termo": "comer babosa",
+            "valor": 40,
+            "base": "babosa"
+          },
+          {
+            "termo": "planta babosa",
+            "valor": 32,
+            "base": "babosa"
+          },
+          {
+            "termo": "como plantar morango",
+            "valor": 52,
+            "base": "como plantar"
+          },
+          {
+            "termo": "como plantar mamão",
+            "valor": 31,
+            "base": "como plantar"
+          },
+          {
+            "termo": "vaso de vidro",
+            "valor": 31,
+            "base": "plantas para vaso"
+          },
+          {
+            "termo": "folhagens para ambiente interno",
+            "valor": 13,
+            "base": "folhagens"
+          },
+          {
+            "termo": "folhagens png",
+            "valor": 23,
+            "base": "folhagens"
+          },
+          {
+            "termo": "orquídea significado",
+            "valor": 29,
+            "base": "orquídea"
+          },
+          {
+            "termo": "orquídea amarela",
+            "valor": 25,
+            "base": "orquídea"
+          },
+          {
+            "termo": "orquídea preço",
+            "valor": 23,
+            "base": "orquídea"
+          },
+          {
+            "termo": "orquídea valor",
+            "valor": 21,
+            "base": "orquídea"
+          },
+          {
+            "termo": "mini orquídea",
+            "valor": 20,
+            "base": "orquídea"
+          },
+          {
+            "termo": "olho de jabuticaba",
+            "valor": 14,
+            "base": "jabuticaba"
+          },
+          {
+            "termo": "jabuticaba no vaso",
+            "valor": 13,
+            "base": "jabuticaba"
+          },
+          {
+            "termo": "sonhar com jabuticaba",
+            "valor": 13,
+            "base": "jabuticaba"
+          },
+          {
+            "termo": "fruta jabuticaba",
+            "valor": 51,
+            "base": "jabuticaba"
+          },
+          {
+            "termo": "pendente jabuticaba",
+            "valor": 30,
+            "base": "jabuticaba"
+          },
+          {
+            "termo": "muda de jiboia como fazer",
+            "valor": 1,
+            "base": "como fazer muda"
+          },
+          {
+            "termo": "como fazer muda de zamioculca",
+            "valor": 1,
+            "base": "como fazer muda"
+          },
+          {
+            "termo": "como fazer muda de cereja",
+            "valor": 1,
+            "base": "como fazer muda"
+          },
+          {
+            "termo": "como fazer muda de coco",
+            "valor": 1,
+            "base": "como fazer muda"
+          },
+          {
+            "termo": "como fazer muda de abacate",
+            "valor": 1,
+            "base": "como fazer muda"
+          },
+          {
+            "termo": "flor do deserto",
+            "valor": 100,
+            "base": "rosa do deserto"
+          },
+          {
+            "termo": "rosa do deserto é venenosa",
+            "valor": 40,
+            "base": "rosa do deserto"
+          },
+          {
+            "termo": "costela de adão planta",
+            "valor": 100,
+            "base": "costela de adão"
+          },
+          {
+            "termo": "tipos de costela de adão",
+            "valor": 4,
+            "base": "costela de adão"
+          },
+          {
+            "termo": "mini suculentas lembrancinhas",
+            "valor": 14,
+            "base": "suculentas"
+          },
+          {
+            "termo": "adubo para suculentas",
+            "valor": 9,
+            "base": "suculentas"
+          },
+          {
+            "termo": "mini suculentas",
+            "valor": 100,
+            "base": "suculentas"
+          },
+          {
+            "termo": "plantinhas suculentas",
+            "valor": 10,
+            "base": "suculentas"
+          },
+          {
+            "termo": "cactos grandes",
+            "valor": 17,
+            "base": "cactos"
+          },
+          {
+            "termo": "cactos png",
+            "valor": 13,
+            "base": "cactos"
+          },
+          {
+            "termo": "antúrio vermelho significado",
+            "valor": 5,
+            "base": "antúrio"
+          },
+          {
+            "termo": "antúrio amarelo",
+            "valor": 6,
+            "base": "antúrio"
+          },
+          {
+            "termo": "horta comunitária",
+            "valor": 41,
+            "base": "horta"
+          },
+          {
+            "termo": "andrea horta",
+            "valor": 29,
+            "base": "horta"
+          },
+          {
+            "termo": "wanda horta",
+            "valor": 28,
+            "base": "horta"
+          },
+          {
+            "termo": "mini horta",
+            "valor": 26,
+            "base": "horta"
+          },
+          {
+            "termo": "horta apartamento",
+            "valor": 25,
+            "base": "horta"
+          },
+          {
+            "termo": "a batalha dos vegetais",
+            "valor": 8,
+            "base": "vegetais"
+          },
+          {
+            "termo": "mix de vegetais",
+            "valor": 7,
+            "base": "vegetais"
+          },
+          {
+            "termo": "exemplo de vegetais",
+            "valor": 7,
+            "base": "vegetais"
+          },
+          {
+            "termo": "lista de vegetais",
+            "valor": 6,
+            "base": "vegetais"
+          },
+          {
+            "termo": "vegetais verde escuro",
+            "valor": 1,
+            "base": "vegetais"
+          },
+          {
+            "termo": "monstera adansonii variegata",
+            "valor": 4,
+            "base": "monstera"
+          },
+          {
+            "termo": "monstera burle marx",
+            "valor": 2,
+            "base": "monstera"
+          },
+          {
+            "termo": "mini monstera",
+            "valor": 13,
+            "base": "monstera"
+          },
+          {
+            "termo": "monstera adansoni",
+            "valor": 13,
+            "base": "monstera"
+          },
+          {
+            "termo": "monstera fruta",
+            "valor": 10,
+            "base": "monstera"
+          },
+          {
+            "termo": "o que plantar na lua minguante",
+            "valor": 13,
+            "base": "o que plantar"
+          },
+          {
+            "termo": "o que plantar em janeiro",
+            "valor": 9,
+            "base": "o que plantar"
+          },
+          {
+            "termo": "o que é verruga plantar",
+            "valor": 8,
+            "base": "o que plantar"
+          },
+          {
+            "termo": "refúgio das bromélias",
+            "valor": 5,
+            "base": "bromélias"
+          }
+        ],
+        "related_rising": [
+          {
+            "termo": "cilia flores",
+            "valor": "850",
+            "base": "flores"
+          },
+          {
+            "termo": "alba flores",
+            "valor": "70",
+            "base": "flores"
+          },
+          {
+            "termo": "chris flores",
+            "valor": "50",
+            "base": "flores"
+          },
+          {
+            "termo": "aloe vera e babosa é a mesma coisa",
+            "valor": "130",
+            "base": "babosa"
+          },
+          {
+            "termo": "babosa gosta de sol ou sombra",
+            "valor": "70",
+            "base": "babosa"
+          },
+          {
+            "termo": "como hidratar o cabelo com babosa",
+            "valor": "50",
+            "base": "babosa"
+          },
+          {
+            "termo": "como plantar girassol na terra",
+            "valor": "8900",
+            "base": "como plantar"
+          },
+          {
+            "termo": "como plantar chuchu em vaso",
+            "valor": "300",
+            "base": "como plantar"
+          },
+          {
+            "termo": "como plantar baunilha",
+            "valor": "100",
+            "base": "como plantar"
+          },
+          {
+            "termo": "orquídea pingo de ouro",
+            "valor": "80",
+            "base": "orquídea"
+          },
+          {
+            "termo": "anaconda 2 a caçada pela orquídea sangrenta",
+            "valor": "80",
+            "base": "orquídea"
+          },
+          {
+            "termo": "orquídea negra boticário",
+            "valor": "70",
+            "base": "orquídea"
+          },
+          {
+            "termo": "como fazer licor de jabuticaba caseiro",
+            "valor": "4950",
+            "base": "jabuticaba"
+          },
+          {
+            "termo": "receita de licor de jabuticaba",
+            "valor": "80",
+            "base": "jabuticaba"
+          },
+          {
+            "termo": "cachaça de jabuticaba",
+            "valor": "40",
+            "base": "jabuticaba"
+          },
+          {
+            "termo": "como fazer muda de bougainville com galho",
+            "valor": "8100",
+            "base": "como fazer muda"
+          },
+          {
+            "termo": "como fazer muda de roseira com galho",
+            "valor": "150",
+            "base": "como fazer muda"
+          },
+          {
+            "termo": "como fazer muda de alface",
+            "valor": "150",
+            "base": "como fazer muda"
+          },
+          {
+            "termo": "rosa do deserto júlio césar",
+            "valor": "14450",
+            "base": "rosa do deserto"
+          },
+          {
+            "termo": "uniflora rosa do deserto",
+            "valor": "6100",
+            "base": "rosa do deserto"
+          },
+          {
+            "termo": "como fazer enxerto de rosa do deserto",
+            "valor": "200",
+            "base": "rosa do deserto"
+          },
+          {
+            "termo": "rotulos para suculentas",
+            "valor": "200",
+            "base": "suculentas"
+          },
+          {
+            "termo": "horta em inglês",
+            "valor": "150",
+            "base": "horta"
+          },
+          {
+            "termo": "luísa horta",
+            "valor": "140",
+            "base": "horta"
+          },
+          {
+            "termo": "horta 31",
+            "valor": "100",
+            "base": "horta"
+          },
+          {
+            "termo": "vegetais ricos em calcio",
+            "valor": "180",
+            "base": "vegetais"
+          },
+          {
+            "termo": "diferença entre legumes e vegetais",
+            "valor": "100",
+            "base": "vegetais"
+          },
+          {
+            "termo": "monstera acuminata",
+            "valor": "40250",
+            "base": "monstera"
+          }
+        ],
+        "seeds": [
+          {
+            "termo": "flores",
+            "valor": 91.2
+          },
+          {
+            "termo": "babosa",
+            "valor": 77.8
+          },
+          {
+            "termo": "plantas que",
+            "valor": 73.8
+          },
+          {
+            "termo": "como plantar",
+            "valor": 73.0
+          },
+          {
+            "termo": "plantas para vaso",
+            "valor": 65.7
+          },
+          {
+            "termo": "folhagens",
+            "valor": 45.7
+          },
+          {
+            "termo": "orquídea",
+            "valor": 40.1
+          },
+          {
+            "termo": "jabuticaba",
+            "valor": 40.0
+          },
+          {
+            "termo": "como fazer muda",
+            "valor": 25.2
+          },
+          {
+            "termo": "rosa do deserto",
+            "valor": 23.7
+          },
+          {
+            "termo": "costela de adão",
+            "valor": 14.2
+          },
+          {
+            "termo": "suculentas",
+            "valor": 10.8
+          },
+          {
+            "termo": "cactos",
+            "valor": 10.0
+          },
+          {
+            "termo": "como regar",
+            "valor": 8.8
+          },
+          {
+            "termo": "antúrio",
+            "valor": 8.3
+          },
+          {
+            "termo": "horta",
+            "valor": 8.2
+          },
+          {
+            "termo": "como adubar",
+            "valor": 6.3
+          },
+          {
+            "termo": "vegetais",
+            "valor": 4.8
+          },
+          {
+            "termo": "plantas para apartamento",
+            "valor": 4.0
+          },
+          {
+            "termo": "monstera",
+            "valor": 3.1
+          },
+          {
+            "termo": "o que plantar",
+            "valor": 2.9
+          },
+          {
+            "termo": "bromélias",
+            "valor": 2.9
+          },
+          {
+            "termo": "árvores frutíferas",
+            "valor": 0.8
+          },
+          {
+            "termo": "ervas e temperos",
+            "valor": 0.2
+          },
+          {
+            "termo": "plantas de sombra",
+            "valor": 0.0
+          }
+        ]
+      },
+      "cauda_longa": [
+        {
+          "termo": "rosa do deserto é venenosa",
+          "base": "rosa do deserto"
+        },
+        {
+          "termo": "como fazer muda de zamioculca",
+          "base": "como fazer muda"
+        },
+        {
+          "termo": "como fazer muda de jiboia",
+          "base": "como fazer muda"
+        },
+        {
+          "termo": "como plantar morango",
+          "base": "como plantar"
+        },
+        {
+          "termo": "ervas e temperos africanos",
+          "base": "ervas e temperos"
+        },
+        {
+          "termo": "ervas e temperos naturais",
+          "base": "ervas e temperos"
+        },
+        {
+          "termo": "o que plantar na lua cheia",
+          "base": "o que plantar"
+        },
+        {
+          "termo": "o que plantar na lua minguante",
+          "base": "o que plantar"
+        },
+        {
+          "termo": "como adubar a zamioculca",
+          "base": "como adubar"
+        },
+        {
+          "termo": "costela de adão planta",
+          "base": "costela de adão"
+        }
+      ],
+      "reddit": [],
+      "youtube": []
+    },
+    "decoracao": {
+      "label": "Decoração",
+      "prioridade": false,
+      "google_trends": {
+        "trending": [],
+        "related_top": [
+          {
+            "termo": "bolo simples",
+            "valor": 5,
+            "base": "bolo"
+          },
+          {
+            "termo": "bolo branco",
+            "valor": 2,
+            "base": "bolo"
+          },
+          {
+            "termo": "decoração de natal",
+            "valor": 38,
+            "base": "natal"
+          },
+          {
+            "termo": "roupa de natal",
+            "valor": 13,
+            "base": "natal"
+          },
+          {
+            "termo": "preto ano novo",
+            "valor": 8,
+            "base": "ano novo"
+          },
+          {
+            "termo": "painel de festa",
+            "valor": 11,
+            "base": "painel"
+          },
+          {
+            "termo": "painel solar",
+            "valor": 32,
+            "base": "painel"
+          },
+          {
+            "termo": "painel redondo",
+            "valor": 21,
+            "base": "painel"
+          },
+          {
+            "termo": "painel frontal",
+            "valor": 15,
+            "base": "painel"
+          },
+          {
+            "termo": "painel romano",
+            "valor": 10,
+            "base": "painel"
+          },
+          {
+            "termo": "molde de gesso",
+            "valor": 9,
+            "base": "molde"
+          },
+          {
+            "termo": "molde vela",
+            "valor": 11,
+            "base": "molde"
+          },
+          {
+            "termo": "molde sacola",
+            "valor": 9,
+            "base": "molde"
+          },
+          {
+            "termo": "máscara elseve",
+            "valor": 30,
+            "base": "máscara"
+          },
+          {
+            "termo": "máscara amend",
+            "valor": 27,
+            "base": "máscara"
+          },
+          {
+            "termo": "máscara preta",
+            "valor": 25,
+            "base": "máscara"
+          },
+          {
+            "termo": "máscara lola",
+            "valor": 23,
+            "base": "máscara"
+          },
+          {
+            "termo": "máscara filme",
+            "valor": 22,
+            "base": "máscara"
+          },
+          {
+            "termo": "squishy",
+            "valor": 17,
+            "base": "para imprimir"
+          },
+          {
+            "termo": "calendário 2027",
+            "valor": 16,
+            "base": "para imprimir"
+          },
+          {
+            "termo": "halloween 2026",
+            "valor": 48,
+            "base": "halloween"
+          },
+          {
+            "termo": "google halloween",
+            "valor": 45,
+            "base": "halloween"
+          },
+          {
+            "termo": "halloween game",
+            "valor": 27,
+            "base": "halloween"
+          },
+          {
+            "termo": "michael myers",
+            "valor": 22,
+            "base": "halloween"
+          },
+          {
+            "termo": "halloween 2016",
+            "valor": 20,
+            "base": "halloween"
+          },
+          {
+            "termo": "laser tag",
+            "valor": 21,
+            "base": "tag"
+          },
+          {
+            "termo": "tag manager",
+            "valor": 21,
+            "base": "tag"
+          },
+          {
+            "termo": "apple tag",
+            "valor": 21,
+            "base": "tag"
+          },
+          {
+            "termo": "veloe tag",
+            "valor": 19,
+            "base": "tag"
+          },
+          {
+            "termo": "gorila tag",
+            "valor": 18,
+            "base": "tag"
+          },
+          {
+            "termo": "eva green",
+            "valor": 34,
+            "base": "eva"
+          },
+          {
+            "termo": "folha eva",
+            "valor": 27,
+            "base": "eva"
+          },
+          {
+            "termo": "massa eva",
+            "valor": 26,
+            "base": "eva"
+          },
+          {
+            "termo": "chinelo eva",
+            "valor": 25,
+            "base": "eva"
+          },
+          {
+            "termo": "eva letra",
+            "valor": 24,
+            "base": "eva"
+          },
+          {
+            "termo": "convite de natal",
+            "valor": 18,
+            "base": "convite"
+          },
+          {
+            "termo": "convite 15 anos",
+            "valor": 11,
+            "base": "convite"
+          },
+          {
+            "termo": "convite interativo",
+            "valor": 11,
+            "base": "convite"
+          },
+          {
+            "termo": "etiquetas e adesivos",
+            "valor": 9,
+            "base": "etiquetas"
+          },
+          {
+            "termo": "etiquetas personalizadas",
+            "valor": 33,
+            "base": "etiquetas"
+          },
+          {
+            "termo": "fazer etiquetas",
+            "valor": 26,
+            "base": "etiquetas"
+          },
+          {
+            "termo": "etiquetas pimaco",
+            "valor": 25,
+            "base": "etiquetas"
+          },
+          {
+            "termo": "etiquetas correios",
+            "valor": 13,
+            "base": "etiquetas"
+          },
+          {
+            "termo": "quando e dia dos pais",
+            "valor": 52,
+            "base": "dia dos pais"
+          },
+          {
+            "termo": "que dia foi o dia dos pais",
+            "valor": 48,
+            "base": "dia dos pais"
+          },
+          {
+            "termo": "dia dos pais 2026",
+            "valor": 33,
+            "base": "dia dos pais"
+          },
+          {
+            "termo": "ideias de lembrança de natal",
+            "valor": 5,
+            "base": "lembrança"
+          },
+          {
+            "termo": "lembrança para homem",
+            "valor": 5,
+            "base": "lembrança"
+          },
+          {
+            "termo": "lembrança cacau show",
+            "valor": 5,
+            "base": "lembrança"
+          },
+          {
+            "termo": "doce lembrança",
+            "valor": 5,
+            "base": "lembrança"
+          },
+          {
+            "termo": "quando é o dia das crianças",
+            "valor": 50,
+            "base": "dia das crianças"
+          },
+          {
+            "termo": "feliz dia das crianças",
+            "valor": 10,
+            "base": "dia das crianças"
+          },
+          {
+            "termo": "12 de outubro dia das crianças",
+            "valor": 4,
+            "base": "dia das crianças"
+          },
+          {
+            "termo": "presente dia das crianças 10 anos",
+            "valor": 2,
+            "base": "dia das crianças"
+          },
+          {
+            "termo": "kit lembrancinha dia das crianças",
+            "valor": 1,
+            "base": "dia das crianças"
+          },
+          {
+            "termo": "feltro natal",
+            "valor": 100,
+            "base": "feltro"
+          },
+          {
+            "termo": "kit feltro",
+            "valor": 26,
+            "base": "feltro"
+          },
+          {
+            "termo": "feltro automotivo",
+            "valor": 21,
+            "base": "feltro"
+          },
+          {
+            "termo": "feltro branco",
+            "valor": 14,
+            "base": "feltro"
+          },
+          {
+            "termo": "feltro verde",
+            "valor": 14,
+            "base": "feltro"
+          },
+          {
+            "termo": "festa junina desenho",
+            "valor": 20,
+            "base": "festa junina"
+          },
+          {
+            "termo": "maior festa junina do brasil",
+            "valor": 4,
+            "base": "festa junina"
+          },
+          {
+            "termo": "dia das mães 2027",
+            "valor": 100,
+            "base": "dia das mães"
+          },
+          {
+            "termo": "quando é dia das mães",
+            "valor": 27,
+            "base": "dia das mães"
+          },
+          {
+            "termo": "frases curtas para o dia das mães",
+            "valor": 1,
+            "base": "dia das mães"
+          },
+          {
+            "termo": "dia dos namorados é quando",
+            "valor": 29,
+            "base": "dia dos namorados"
+          },
+          {
+            "termo": "dia dos namorados estados unidos",
+            "valor": 6,
+            "base": "dia dos namorados"
+          },
+          {
+            "termo": "dia dos namorados no japão",
+            "valor": 3,
+            "base": "dia dos namorados"
+          }
+        ],
+        "related_rising": [
+          {
+            "termo": "ofício da imaculada conceição pdf completo e com letras bem grandes",
+            "valor": "300",
+            "base": "letras"
+          },
+          {
+            "termo": "letras japonesas",
+            "valor": "40",
+            "base": "letras"
+          },
+          {
+            "termo": "filme de natal 2026",
+            "valor": "50",
+            "base": "natal"
+          },
+          {
+            "termo": "carta molde new ace",
+            "valor": "100",
+            "base": "molde"
+          },
+          {
+            "termo": "carta molde delara",
+            "valor": "50",
+            "base": "molde"
+          },
+          {
+            "termo": "máscara matizadora vermelha",
+            "valor": "60",
+            "base": "máscara"
+          },
+          {
+            "termo": "máscara facial coreana",
+            "valor": "50",
+            "base": "máscara"
+          },
+          {
+            "termo": "o homem da máscara de ferro",
+            "valor": "50",
+            "base": "máscara"
+          },
+          {
+            "termo": "cartões de natal para imprimir grátis pdf",
+            "valor": "80",
+            "base": "para imprimir"
+          },
+          {
+            "termo": "calendario 2027 para imprimir mes a mes",
+            "valor": "70",
+            "base": "para imprimir"
+          },
+          {
+            "termo": "planner 2027 para imprimir",
+            "valor": "40",
+            "base": "para imprimir"
+          },
+          {
+            "termo": "19 letra do alfabeto",
+            "valor": "90",
+            "base": "alfabeto"
+          },
+          {
+            "termo": "alfabeto georgiano",
+            "valor": "60",
+            "base": "alfabeto"
+          },
+          {
+            "termo": "alfabeto japonês",
+            "valor": "40",
+            "base": "alfabeto"
+          },
+          {
+            "termo": "google doodle halloween 2",
+            "valor": "14000",
+            "base": "halloween"
+          },
+          {
+            "termo": "fanta halloween 2026",
+            "valor": "100",
+            "base": "halloween"
+          },
+          {
+            "termo": "hotel halloween penedo",
+            "valor": "80",
+            "base": "halloween"
+          },
+          {
+            "termo": "eva spa",
+            "valor": "500",
+            "base": "eva"
+          },
+          {
+            "termo": "eva andressa",
+            "valor": "80",
+            "base": "eva"
+          },
+          {
+            "termo": "o convite onde assistir",
+            "valor": "70",
+            "base": "convite"
+          },
+          {
+            "termo": "fazer convite online grátis para whatsapp",
+            "valor": "60",
+            "base": "convite"
+          },
+          {
+            "termo": "o convite filme 2026",
+            "valor": "40",
+            "base": "convite"
+          },
+          {
+            "termo": "como criar etiquetas no whatsapp business",
+            "valor": "7750",
+            "base": "etiquetas"
+          },
+          {
+            "termo": "casa das etiquetas",
+            "valor": "90",
+            "base": "etiquetas"
+          },
+          {
+            "termo": "fazan etiquetas",
+            "valor": "90",
+            "base": "etiquetas"
+          },
+          {
+            "termo": "o que ficou na lembrança filme",
+            "valor": "7350",
+            "base": "lembrança"
+          },
+          {
+            "termo": "hélio e junior vaga lembrança",
+            "valor": "350",
+            "base": "lembrança"
+          },
+          {
+            "termo": "lembrança de natal para funcionarios",
+            "valor": "100",
+            "base": "lembrança"
+          },
+          {
+            "termo": "presente dia das crianças 12 anos",
+            "valor": "200",
+            "base": "dia das crianças"
+          },
+          {
+            "termo": "arvore de natal de feltro na parede",
+            "valor": "6700",
+            "base": "feltro"
+          },
+          {
+            "termo": "folha de feltro",
+            "valor": "110",
+            "base": "feltro"
+          },
+          {
+            "termo": "bota de natal de feltro",
+            "valor": "50",
+            "base": "feltro"
+          }
+        ],
+        "seeds": [
+          {
+            "termo": "letras",
+            "valor": 87.1
+          },
+          {
+            "termo": "bolo",
+            "valor": 82.1
+          },
+          {
+            "termo": "cartão",
+            "valor": 79.2
+          },
+          {
+            "termo": "carnaval",
+            "valor": 77.2
+          },
+          {
+            "termo": "natal",
+            "valor": 75.6
+          },
+          {
+            "termo": "ano novo",
+            "valor": 45.7
+          },
+          {
+            "termo": "painel",
+            "valor": 40.9
+          },
+          {
+            "termo": "molde",
+            "valor": 31.3
+          },
+          {
+            "termo": "máscara",
+            "valor": 28.6
+          },
+          {
+            "termo": "para imprimir",
+            "valor": 23.7
+          },
+          {
+            "termo": "alfabeto",
+            "valor": 18.8
+          },
+          {
+            "termo": "halloween",
+            "valor": 16.1
+          },
+          {
+            "termo": "tag",
+            "valor": 13.1
+          },
+          {
+            "termo": "eva",
+            "valor": 12.0
+          },
+          {
+            "termo": "convite",
+            "valor": 8.0
+          },
+          {
+            "termo": "enfeite",
+            "valor": 7.4
+          },
+          {
+            "termo": "etiquetas",
+            "valor": 6.4
+          },
+          {
+            "termo": "dia dos pais",
+            "valor": 2.8
+          },
+          {
+            "termo": "lembrança",
+            "valor": 2.4
+          },
+          {
+            "termo": "dia das crianças",
+            "valor": 2.0
+          },
+          {
+            "termo": "feltro",
+            "valor": 2.0
+          },
+          {
+            "termo": "páscoa",
+            "valor": 0.0
+          },
+          {
+            "termo": "festa junina",
+            "valor": 0.0
+          },
+          {
+            "termo": "dia das mães",
+            "valor": 0.0
+          },
+          {
+            "termo": "dia dos namorados",
+            "valor": 0.0
+          }
+        ]
+      },
+      "cauda_longa": [
+        {
+          "termo": "festa junina desenho",
+          "base": "festa junina"
+        },
+        {
+          "termo": "festa junina nordeste",
+          "base": "festa junina"
+        },
+        {
+          "termo": "dia das mães 2027",
+          "base": "dia das mães"
+        },
+        {
+          "termo": "dia das mães é quando",
+          "base": "dia das mães"
+        },
+        {
+          "termo": "dia dos namorados nos estados unidos",
+          "base": "dia dos namorados"
+        },
+        {
+          "termo": "dia dos namorados é quando",
+          "base": "dia dos namorados"
+        },
+        {
+          "termo": "dia dos pais 2026",
+          "base": "dia dos pais"
+        },
+        {
+          "termo": "dia dos pais é quando",
+          "base": "dia dos pais"
+        },
+        {
+          "termo": "dia das crianças é quando",
+          "base": "dia das crianças"
+        }
+      ],
+      "reddit": [],
+      "youtube": []
+    },
+    "pet": {
+      "label": "Pet",
+      "prioridade": false,
+      "google_trends": {
+        "trending": [],
+        "related_top": [
+          {
+            "termo": "vitamina para pelo de cachorro",
+            "valor": 100,
+            "base": "vitamina para cachorro"
+          },
+          {
+            "termo": "vitamina b12 para cachorro",
+            "valor": 85,
+            "base": "vitamina para cachorro"
+          },
+          {
+            "termo": "vitamina para cachorro comer",
+            "valor": 54,
+            "base": "vitamina para cachorro"
+          },
+          {
+            "termo": "vitamina para queda de pelo de cachorro",
+            "valor": 35,
+            "base": "vitamina para cachorro"
+          },
+          {
+            "termo": "vitamina para cachorro que não quer comer",
+            "valor": 14,
+            "base": "vitamina para cachorro"
+          },
+          {
+            "termo": "suplemento para cachorro engordar",
+            "valor": 17,
+            "base": "suplemento para cachorro"
+          },
+          {
+            "termo": "para que serve probiótico para cachorro",
+            "valor": 100,
+            "base": "probiótico para cachorro"
+          }
+        ],
+        "related_rising": [],
+        "seeds": [
+          {
+            "termo": "ração natural para cachorro",
+            "valor": 33.1
+          },
+          {
+            "termo": "vitamina para cachorro",
+            "valor": 31.3
+          },
+          {
+            "termo": "suplemento para cachorro",
+            "valor": 22.6
+          },
+          {
+            "termo": "probiótico para cachorro",
+            "valor": 16.0
+          },
+          {
+            "termo": "cachorro sem apetite",
+            "valor": 8.1
+          },
+          {
+            "termo": "queda de pelo cachorro",
+            "valor": 7.4
+          },
+          {
+            "termo": "proteína para cachorro",
+            "valor": 6.8
+          },
+          {
+            "termo": "imunidade cachorro",
+            "valor": 6.8
+          },
+          {
+            "termo": "suplemento para cachorro idoso",
+            "valor": 5.8
+          },
+          {
+            "termo": "cachorro com diarreia crônica",
+            "valor": 3.4
+          },
+          {
+            "termo": "pelo opaco cachorro",
+            "valor": 3.2
+          },
+          {
+            "termo": "suplemento para filhote de cachorro",
+            "valor": 3.2
+          },
+          {
+            "termo": "cachorro perdendo pelo",
+            "valor": 1.9
+          },
+          {
+            "termo": "displasia em cachorro",
+            "valor": 1.6
+          },
+          {
+            "termo": "articulação cachorro",
+            "valor": 1.4
+          },
+          {
+            "termo": "ômega 3 para cachorro",
+            "valor": 0.6
+          },
+          {
+            "termo": "colágeno para cachorro",
+            "valor": 0.0
+          },
+          {
+            "termo": "dieta barf cachorro",
+            "valor": 0.0
+          },
+          {
+            "termo": "nutrição canina",
+            "valor": 0.0
+          },
+          {
+            "termo": "cálcio para cachorro",
+            "valor": 0.0
+          },
+          {
+            "termo": "cachorro de grande porte alimentação",
+            "valor": 0.0
+          },
+          {
+            "termo": "como dar suplemento para cachorro",
+            "valor": 0.0
+          },
+          {
+            "termo": "cachorro pode tomar vitamina humana",
+            "valor": 0.0
+          },
+          {
+            "termo": "pelo bonito cachorro",
+            "valor": 0.0
+          },
+          {
+            "termo": "suplemento para cachorro vale a pena",
+            "valor": 0.0
+          }
+        ]
+      },
+      "cauda_longa": [
+        {
+          "termo": "suplemento para cachorro engordar",
+          "base": "suplemento para cachorro"
+        },
+        {
+          "termo": "vitamina para cachorro que não quer comer",
+          "base": "vitamina para cachorro"
+        },
+        {
+          "termo": "vitamina para cachorro queda de pelo",
+          "base": "vitamina para cachorro"
+        },
+        {
+          "termo": "vitamina para cachorro ficar forte",
+          "base": "vitamina para cachorro"
+        },
+        {
+          "termo": "probiótico para cachorro para que serve",
+          "base": "probiótico para cachorro"
+        },
+        {
+          "termo": "cachorro perdendo pelo o que fazer",
+          "base": "cachorro perdendo pelo"
+        },
+        {
+          "termo": "displasia em cachorro pastor alemão",
+          "base": "displasia em cachorro"
+        }
+      ],
+      "reddit": [],
+      "youtube": []
+    },
+    "educacao": {
+      "label": "Matemática e Gestão Escolar",
+      "prioridade": false,
+      "google_trends": {
+        "trending": [],
+        "related_top": [
+          {
+            "termo": "modelo de portfólio educação infantil",
+            "valor": 46,
+            "base": "portfólio educação infantil"
+          }
+        ],
+        "related_rising": [],
+        "seeds": [
+          {
+            "termo": "portfólio educação infantil",
+            "valor": 32.6
+          },
+          {
+            "termo": "tabuada para imprimir",
+            "valor": 27.0
+          },
+          {
+            "termo": "plano de aula bncc educação infantil",
+            "valor": 15.5
+          },
+          {
+            "termo": "relatório descritivo do aluno",
+            "valor": 6.0
+          },
+          {
+            "termo": "atividades de história para imprimir",
+            "valor": 4.2
+          },
+          {
+            "termo": "contas de multiplicação para imprimir",
+            "valor": 3.8
+          },
+          {
+            "termo": "contas de divisão para imprimir",
+            "valor": 3.1
+          },
+          {
+            "termo": "maquete do sistema solar como fazer",
+            "valor": 3.0
+          },
+          {
+            "termo": "atividades de artes para imprimir",
+            "valor": 1.6
+          },
+          {
+            "termo": "atividades de matemática 4 ano para imprimir",
+            "valor": 1.3
+          },
+          {
+            "termo": "projetos escolares ensino fundamental",
+            "valor": 0.7
+          },
+          {
+            "termo": "relatório individual de aluno educação infantil",
+            "valor": 0.6
+          },
+          {
+            "termo": "atividades de matemática 3 ano para imprimir",
+            "valor": 0.5
+          },
+          {
+            "termo": "atividades de matemática 1 ano para imprimir",
+            "valor": 0.3
+          },
+          {
+            "termo": "atividades de matemática 2 ano para imprimir",
+            "valor": 0.2
+          },
+          {
+            "termo": "atividades de matemática 5 ano para imprimir",
+            "valor": 0.2
+          },
+          {
+            "termo": "boletim escolar para imprimir",
+            "valor": 0.0
+          },
+          {
+            "termo": "ficha de avaliação educação infantil",
+            "valor": 0.0
+          },
+          {
+            "termo": "plano de aula pronto para imprimir",
+            "valor": 0.0
+          },
+          {
+            "termo": "diário de classe para imprimir",
+            "valor": 0.0
+          },
+          {
+            "termo": "ata de reunião de pais e mestres",
+            "valor": 0.0
+          },
+          {
+            "termo": "ficha de observação do aluno",
+            "valor": 0.0
+          },
+          {
+            "termo": "contas de adição para imprimir",
+            "valor": 0.0
+          },
+          {
+            "termo": "contas de subtração para imprimir",
+            "valor": 0.0
+          },
+          {
+            "termo": "atividades de ciências para imprimir",
+            "valor": 0.0
+          }
+        ]
+      },
+      "cauda_longa": [
+        {
+          "termo": "portfólio educação infantil canva",
+          "base": "portfólio educação infantil"
+        },
+        {
+          "termo": "atividades de matemática 4 ano para imprimir com gabarito",
+          "base": "atividades de matemática 4 ano para imprimir"
+        },
+        {
+          "termo": "atividades de matemática 4 ano para imprimir adição e subtração",
+          "base": "atividades de matemática 4 ano para imprimir"
+        }
+      ],
+      "reddit": [],
+      "youtube": []
+    },
+    "desenvolvimento": {
+      "label": "Desenvolvimento Infantil",
+      "prioridade": false,
+      "google_trends": {
+        "trending": [],
+        "related_top": [
+          {
+            "termo": "sintomas de ansiedade em crianças",
+            "valor": 100,
+            "base": "ansiedade em crianças"
+          }
+        ],
+        "related_rising": [],
+        "seeds": [
+          {
+            "termo": "tdah em crianças",
+            "valor": 37.0
+          },
+          {
+            "termo": "brinquedos educativos para crianças",
+            "valor": 24.6
+          },
+          {
+            "termo": "como brincar com bebê",
+            "valor": 18.7
+          },
+          {
+            "termo": "desenvolvimento da linguagem infantil",
+            "valor": 14.1
+          },
+          {
+            "termo": "fonoaudiologia infantil",
+            "valor": 12.5
+          },
+          {
+            "termo": "atraso na fala",
+            "valor": 11.0
+          },
+          {
+            "termo": "dislexia em crianças",
+            "valor": 7.8
+          },
+          {
+            "termo": "ansiedade em crianças",
+            "valor": 7.7
+          },
+          {
+            "termo": "método montessori",
+            "valor": 4.9
+          },
+          {
+            "termo": "criança não fala 2 anos",
+            "valor": 4.6
+          },
+          {
+            "termo": "como colocar limites nos filhos",
+            "valor": 3.2
+          },
+          {
+            "termo": "atividades para criança com tdah",
+            "valor": 3.1
+          },
+          {
+            "termo": "como estimular a fala da criança",
+            "valor": 0.7
+          },
+          {
+            "termo": "sinais de autismo em crianças",
+            "valor": 0.0
+          },
+          {
+            "termo": "como ajudar criança autista em casa",
+            "valor": 0.0
+          },
+          {
+            "termo": "birra infantil como lidar",
+            "valor": 0.0
+          },
+          {
+            "termo": "criança hiperativa o que fazer",
+            "valor": 0.0
+          },
+          {
+            "termo": "choro excessivo bebê",
+            "valor": 0.0
+          },
+          {
+            "termo": "atividades montessori em casa",
+            "valor": 0.0
+          },
+          {
+            "termo": "atividades para estimular criança em casa",
+            "valor": 0.0
+          }
+        ]
+      },
+      "cauda_longa": [
+        {
+          "termo": "atraso na fala o que pode ser",
+          "base": "atraso na fala"
+        },
+        {
+          "termo": "fonoaudiologia infantil porto alegre",
+          "base": "fonoaudiologia infantil"
+        },
+        {
+          "termo": "ansiedade em crianças sintomas",
+          "base": "ansiedade em crianças"
+        },
+        {
+          "termo": "ansiedade em crianças autistas",
+          "base": "ansiedade em crianças"
+        }
+      ],
+      "reddit": [],
+      "youtube": []
+    },
+    "concursos": {
+      "label": "Concursos e Formação Docente",
+      "prioridade": false,
+      "google_trends": {
+        "trending": [],
+        "related_top": [],
+        "related_rising": [],
+        "seeds": [
+          {
+            "termo": "formação continuada professores",
+            "valor": 40.9
+          },
+          {
+            "termo": "concurso professor educação infantil",
+            "valor": 36.1
+          },
+          {
+            "termo": "concurso prefeitura professor",
+            "valor": 31.7
+          },
+          {
+            "termo": "apostila concurso professor",
+            "valor": 18.1
+          },
+          {
+            "termo": "processo seletivo professor 2026",
+            "valor": 15.1
+          },
+          {
+            "termo": "edital concurso professor 2026",
+            "valor": 6.9
+          },
+          {
+            "termo": "concurso público professor 2026",
+            "valor": 2.9
+          },
+          {
+            "termo": "concurso professor municipal 2026",
+            "valor": 0.2
+          },
+          {
+            "termo": "como passar em concurso de professor",
+            "valor": 0.0
+          },
+          {
+            "termo": "questões de concurso professor pedagogia",
+            "valor": 0.0
+          },
+          {
+            "termo": "simulado concurso professor pedagogia",
+            "valor": 0.0
+          },
+          {
+            "termo": "curso de psicopedagogia gratuito",
+            "valor": 0.0
+          },
+          {
+            "termo": "curso de especialização em educação infantil",
+            "valor": 0.0
+          },
+          {
+            "termo": "curso livre para professores online",
+            "valor": 0.0
+          },
+          {
+            "termo": "como obter certificado horas complementares",
+            "valor": 0.0
+          }
+        ]
+      },
+      "cauda_longa": [
+        {
+          "termo": "apostila concurso professor estado sp",
+          "base": "apostila concurso professor"
+        }
+      ],
+      "reddit": [],
+      "youtube": []
+    }
+  },
+  "site_updates": [
+    {
+      "fonte": "InfoEducação",
+      "foco": "Cursos EAD gratuitos e especializações para professores",
+      "titulo": "USP abre vagas em cursos gratuitos de Mestrado, Doutorado e Doutorado Direto 2027",
+      "url": "https://infoeducacao.com.br/usp-abre-vagas-em-cursos-gratuitos-de-mestrado-doutorado-e-doutorado-direto-2027/",
+      "data": "Tue, 08 Dec 2026 18:11:17 +0000",
+      "resumo": "A Faculdade de Filosofia, Ciências e Letras de Ribeirão Preto da Universidade de São Paulo (USP) abriu inscrições para os The post USP abre vagas em cursos gratuitos de Mestrado, Doutorado e Doutorado"
+    },
+    {
+      "fonte": "InfoEducação",
+      "foco": "Cursos EAD gratuitos e especializações para professores",
+      "titulo": "IFSC seleciona alunos para cursos técnicos gratuitos 2027",
+      "url": "https://infoeducacao.com.br/ifsc-seleciona-alunos-para-cursos-tecnicos-gratuitos-2027/",
+      "data": "Tue, 08 Dec 2026 16:41:26 +0000",
+      "resumo": "O Instituto Federal de Educação, Ciência e Tecnologia de Santa Catarina &#8211; IFSC está está selecionando alunos para cursos técnicos The post IFSC seleciona alunos para cursos técnicos gratuitos 20"
+    },
+    {
+      "fonte": "InfoEducação",
+      "foco": "Cursos EAD gratuitos e especializações para professores",
+      "titulo": "Terminam hoje as inscrições para a seleção da especialização gratuita da Unila 2027",
+      "url": "https://infoeducacao.com.br/terminam-hoje-as-inscricoes-para-a-selecao-da-especializacao-gratuita-da-unila-2027/",
+      "data": "Tue, 08 Dec 2026 16:29:01 +0000",
+      "resumo": "Terminam hoje (8) as inscrições para o processo seletivo da especialização gratuita em Direitos Humanos na América Latina, que será The post Terminam hoje as inscrições para a seleção da especializaçã"
+    },
+    {
+      "fonte": "InfoEducação",
+      "foco": "Cursos EAD gratuitos e especializações para professores",
+      "titulo": "Ministério das Cidades e Fiocruz abrem 940 vagas em especialização gratuita 100% online",
+      "url": "https://infoeducacao.com.br/ministerio-das-cidades-e-fiocruz-abrem-940-vagas-em-especializacao-gratuita-100-online/",
+      "data": "Tue, 08 Dec 2026 14:12:12 +0000",
+      "resumo": "A Escola Nacional de Saúde Pública Sergio Arouca (ENSP), unidade técnico-científica da Fundação Oswaldo Cruz (Fiocruz), em parceria com a The post Ministério das Cidades e Fiocruz abrem 940 vagas em e"
+    },
+    {
+      "fonte": "InfoEducação",
+      "foco": "Cursos EAD gratuitos e especializações para professores",
+      "titulo": "USP afertará curso online gratuito sobre Inteligência Financeira em 2027; inscrições abertas",
+      "url": "https://infoeducacao.com.br/usp-afertara-curso-online-gratuito-sobre-inteligencia-financeira-em-2027-inscricoes-abertas/",
+      "data": "Tue, 08 Dec 2026 13:42:01 +0000",
+      "resumo": "As pessoas interessadas em participar do curso gratuito e 100% online sobre Inteligência Financeira com Dados: Transformando Indicadores em Decisões The post USP afertará curso online gratuito sobre I"
+    },
+    {
+      "fonte": "InfoEducação",
+      "foco": "Cursos EAD gratuitos e especializações para professores",
+      "titulo": "UFPel abre vagas em especialização gratuita 2027 para pessoas de todo o Brasil",
+      "url": "https://infoeducacao.com.br/ufpel-abre-vagas-em-especializacao-gratuita-2027-para-pessoas-de-todo-o-brasil/",
+      "data": "Tue, 08 Dec 2026 13:37:45 +0000",
+      "resumo": "A Universidade Federal de Pelotas (UFPel) está recebendo inscrições para o processo seletivo da especialização gratuita em História: Pesquisa, Ensino The post UFPel abre vagas em especialização gratui"
+    },
+    {
+      "fonte": "InfoEducação",
+      "foco": "Cursos EAD gratuitos e especializações para professores",
+      "titulo": "Começam hoje as inscrições para o curso gratuito online da USP sobre IA Generativa",
+      "url": "https://infoeducacao.com.br/comecam-hoje-as-inscricoes-para-o-curso-gratuito-online-da-usp-sobre-ia-generativa/",
+      "data": "Mon, 07 Dec 2026 19:08:26 +0000",
+      "resumo": "Começam hoje, dia 7 de dezembro, as inscrições para o curso gratuito e totalmente online sobre IA Generativa para Decisões The post Começam hoje as inscrições para o curso gratuito online da USP sobre"
+    },
+    {
+      "fonte": "InfoEducação",
+      "foco": "Cursos EAD gratuitos e especializações para professores",
+      "titulo": "SENAR abre inscrições para curso online gratuito de Produção de Flores e oferece certificado",
+      "url": "https://infoeducacao.com.br/senar-abre-inscricoes-para-curso-online-gratuito-de-producao-de-flores-e-oferece-certificado/",
+      "data": "Mon, 07 Dec 2026 10:21:40 +0000",
+      "resumo": "O Serviço Nacional de Aprendizagem Rural (Senar) está recebendo inscrições para o curso gratuito e totalmente online sobre Produção de The post SENAR abre inscrições para curso online gratuito de Prod"
+    },
+    {
+      "fonte": "PEBSP",
+      "foco": "Concursos e processos seletivos para professores de SP",
+      "titulo": "Instituto Federal abre 6.010 vagas em cursos técnicos EaD para o 1º semestre de 2027",
+      "url": "https://www.pebsp.com/instituto-federal-abre-6-010-vagas-em-cursos-tecnicos-ead-para-o-1o-semestre-de-2027-dcs/",
+      "data": "Tue, 08 Dec 2026 19:53:22 +0000",
+      "resumo": "O Instituto Federal do Sul de Minas (IFSULDEMINAS) abriu as inscrições para 6.010 vagas em cursos técnicos subsequentes a distância do 1º semestre de 2027, distribuídas em seis campi e em dezenas de p"
+    },
+    {
+      "fonte": "PEBSP",
+      "foco": "Concursos e processos seletivos para professores de SP",
+      "titulo": "Mediador pedagógico EaD: Unicentro tem vaga com bolsa de R$ 1.100",
+      "url": "https://www.pebsp.com/mediador-pedagogico-ead-unicentro-tem-vaga-com-bolsa-de-r-1-100/",
+      "data": "Tue, 08 Dec 2026 19:45:48 +0000",
+      "resumo": "Mediador pedagógico EaD: Unicentro abre 1 vaga em Pato Branco com bolsa de R$ 1.100 da Capes. Inscrições vão até 11 de dezembro de 2026. O post Mediador pedagógico EaD: Unicentro tem vaga com bolsa de"
+    },
+    {
+      "fonte": "PEBSP",
+      "foco": "Concursos e processos seletivos para professores de SP",
+      "titulo": "Com mercado aquecido, IFSULDEMINAS oferece 1000 vagas para Técnico em Desenvolvimento de Sistemas EAD",
+      "url": "https://www.pebsp.com/tecnico-em-desenvolvimento-de-sistemas-ead-1-000-vagas-no-ifsuldeminas-com-inscricoes-ate-20-01-2027/",
+      "data": "Tue, 08 Dec 2026 17:29:53 +0000",
+      "resumo": "O Instituto Federal do Sul de Minas Gerais (IFSULDEMINAS) abriu inscrições para o Processo Seletivo do Edital 246/2026, destinado a cursos técnicos subsequentes na modalidade a distância (EaD) para o "
+    },
+    {
+      "fonte": "PEBSP",
+      "foco": "Concursos e processos seletivos para professores de SP",
+      "titulo": "MEC e UFPR oferecem 2.400 vagas em Especialização a distância e 100% gratuita",
+      "url": "https://www.pebsp.com/mec-e-ufpr-oferecem-2-400-vagas-em-especializacao-a-distancia-e-100-gratuita/",
+      "data": "Tue, 08 Dec 2026 16:44:58 +0000",
+      "resumo": "O Ministério da Educação (MEC) anunciou, em parceria com a Universidade Federal do Paraná (UFPR), uma especialização primeira infância a distância com 2.400 vagas. As inscrições seguem até 7 de janeir"
+    },
+    {
+      "fonte": "PEBSP",
+      "foco": "Concursos e processos seletivos para professores de SP",
+      "titulo": "IFRR e UFAM abrem 357 vagas em 3 cursos de especialização gratuitos",
+      "url": "https://www.pebsp.com/ifrr-e-ufam-abrem-357-vagas-em-3-cursos-de-especializacao-gratuitos-dcs/",
+      "data": "Tue, 08 Dec 2026 15:36:49 +0000",
+      "resumo": "Duas instituições federais da Região Norte abriram seleções gratuitas de pós-graduação lato sensu: o Instituto Federal de Roraima (IFRR) &#8211; Campus Bonfim oferece 325 vagas em dois cursos EaD no P"
+    },
+    {
+      "fonte": "PEBSP",
+      "foco": "Concursos e processos seletivos para professores de SP",
+      "titulo": "Instituto Federal oferece curso de Inteligência Artificial para professores de todo o Brasil",
+      "url": "https://www.pebsp.com/instituto-federal-oferece-curso-de-inteligencia-artificial-para-professores-de-todo-o-brasil/",
+      "data": "Tue, 08 Dec 2026 15:34:36 +0000",
+      "resumo": "Curso gratuito de IA na sala de aula do IFTO tem 280 horas, é 100% a distância e aceita inscrições até 14 de dezembro de 2026. O post Instituto Federal oferece curso de Inteligência Artificial para pr"
+    },
+    {
+      "fonte": "PEBSP",
+      "foco": "Concursos e processos seletivos para professores de SP",
+      "titulo": "Federal prorroga inscrições para Cursos na área da Educação Especial EAD",
+      "url": "https://www.pebsp.com/federal-prorroga-inscricoes-para-cursos-na-area-da-educacao-especial-ead/",
+      "data": "Tue, 08 Dec 2026 15:25:18 +0000",
+      "resumo": "Cursos gratuitos de educação inclusiva do CERFOCS Bahia têm inscrições prorrogadas até 9 de dezembro de 2026 para professores da rede pública. O post Federal prorroga inscrições para Cursos na área da"
+    },
+    {
+      "fonte": "PEBSP",
+      "foco": "Concursos e processos seletivos para professores de SP",
+      "titulo": "3 Universidades Federais com seleções abertas para quem já tem graduação; 5 mil vagas abertas",
+      "url": "https://www.pebsp.com/3-universidades-federais-com-selecoes-abertas-para-quem-ja-tem-graduacao-5-mil-vagas-abertas/",
+      "data": "Tue, 08 Dec 2026 15:01:13 +0000",
+      "resumo": "Transferência externa 2027: UEM, UFGD e UFRJ somam 5.282 vagas em graduação, com prazos que terminam em 10/12/2026, 08/01 e 11/01/2027. O post 3 Universidades Federais com seleções abertas para quem j"
+    },
+    {
+      "fonte": "Conecta Professores",
+      "foco": "Oportunidades, cursos gratuitos e recursos para professores",
+      "titulo": "IFTO abre inscrições para curso gratuito de Inteligência Artificial na Educação com certificado de 280 horas",
+      "url": "https://conectaprofessores.com/2026/12/08/ifto-abre-inscricoes-para-curso-gratuito-de-inteligencia-artificial-na-educacao-com-certificado-de-280-horas/",
+      "data": "Tue, 08 Dec 2026 22:14:41 +0000",
+      "resumo": "O IFTO oferece curso gratuito e on-line sobre inteligência artificial aplicada à prática docente, com 280 horas e duração aproximada de cinco meses. Profissionais da educação de todo o Brasil podem se"
+    },
+    {
+      "fonte": "Conecta Professores",
+      "foco": "Oportunidades, cursos gratuitos e recursos para professores",
+      "titulo": "MEC oferece 3 mil vagas em curso gratuito de Educação e Tecnologia para professores com certificado de 180 horas",
+      "url": "https://conectaprofessores.com/2026/12/08/mec-oferece-3-mil-vagas-em-curso-gratuito-de-educacao-e-tecnologia-para-professores-com-certificado-de-180-horas/",
+      "data": "Tue, 08 Dec 2026 18:42:58 +0000",
+      "resumo": "O MEC oferece gratuitamente, pela plataforma AVAMEC, o curso Aperfeiçoamento em Educação e Tecnologia, com 3 mil vagas, formato on-line e 180 horas. Destinado a professores da Educação Básica, aborda "
+    },
+    {
+      "fonte": "Conecta Professores",
+      "foco": "Oportunidades, cursos gratuitos e recursos para professores",
+      "titulo": "MEC lança curso gratuito Docência na Socioeducação com 3 mil vagas e certificado de 80 horas",
+      "url": "https://conectaprofessores.com/2026/12/08/mec-lanca-curso-gratuito-docencia-na-socioeducacao-com-3-mil-vagas-e-certificado-de-80-horas/",
+      "data": "Tue, 08 Dec 2026 18:20:05 +0000",
+      "resumo": "O curso gratuito Docência na Socioeducação, oferecido pela EES-RJ, MEC e Ministério dos Direitos Humanos, disponibiliza 3 mil vagas na plataforma AVAMEC. Com 80 horas, formato on-line e certificado, a"
+    },
+    {
+      "fonte": "Conecta Professores",
+      "foco": "Oportunidades, cursos gratuitos e recursos para professores",
+      "titulo": "MEC libera 5 mil vagas em curso gratuito de formação para profissionais da Educação Infantil com certificado de 200 horas",
+      "url": "https://conectaprofessores.com/2026/12/08/mec-libera-5-mil-vagas-em-curso-gratuito-de-formacao-para-profissionais-da-educacao-infantil-com-certificado-de-200-horas/",
+      "data": "Tue, 08 Dec 2026 17:22:39 +0000",
+      "resumo": "O MEC oferece gratuitamente, pelo AVAMEC, um curso on-line de 200 horas para profissionais da Educação Infantil e anos iniciais. Autoinstrucional, aborda desenvolvimento socioemocional, linguagem, bri"
+    },
+    {
+      "fonte": "Conecta Professores",
+      "foco": "Oportunidades, cursos gratuitos e recursos para professores",
+      "titulo": "Licenciatura gratuita em 2027: MEC reúne oportunidades pelo Portal Formação em todo o Brasil",
+      "url": "https://conectaprofessores.com/2026/12/07/licenciatura-gratuita-em-2027-mec-reune-oportunidades-pelo-portal-formacao-em-todo-o-brasil/",
+      "data": "Mon, 07 Dec 2026 23:05:59 +0000",
+      "resumo": "Quem busca uma licenciatura gratuita em 2027 pode usar o Portal Formação do MEC para localizar cursos presenciais e on-line oferecidos por universidades e institutos de todo o país. É essencial pesqui"
+    },
+    {
+      "fonte": "Conecta Professores",
+      "foco": "Oportunidades, cursos gratuitos e recursos para professores",
+      "titulo": "Novas vagas para professores que fizeram a PND podem surgir em breve; MEC orienta municípios",
+      "url": "https://conectaprofessores.com/2026/12/07/novas-vagas-para-professores-que-fizeram-a-pnd-podem-surgir-em-breve-mec-orienta-municipios/",
+      "data": "Mon, 07 Dec 2026 22:23:25 +0000",
+      "resumo": "O MEC orienta municípios que aderiram à Prova Nacional Docente a utilizar seus resultados em processos seletivos para professores. As notas têm validade de três anos, mas cada rede decide se as adotar"
+    },
+    {
+      "fonte": "Conecta Professores",
+      "foco": "Oportunidades, cursos gratuitos e recursos para professores",
+      "titulo": "UEMS abre inscrições para Mestrado Profissional em Educação Científica e Matemática com 20 vagas",
+      "url": "https://conectaprofessores.com/2026/12/07/uems-abre-inscricoes-para-mestrado-profissional-em-educacao-cientifica-e-matematica-com-20-vagas/",
+      "data": "Mon, 07 Dec 2026 21:31:20 +0000",
+      "resumo": "A UEMS abriu inscrições, até 28 de janeiro de 2027, para o Mestrado Profissional em Educação Científica e Matemática, em Dourados. São até 20 vagas para graduados de áreas relacionadas, com ações afir"
+    },
+    {
+      "fonte": "Conecta Professores",
+      "foco": "Oportunidades, cursos gratuitos e recursos para professores",
+      "titulo": "Liga STEAM 2027: professores podem receber R$ 21,5 mil para projetos nas escolas",
+      "url": "https://conectaprofessores.com/2026/12/07/liga-steam-2027-professores-podem-receber-r-215-mil-para-projetos-nas-escolas/",
+      "data": "Mon, 07 Dec 2026 16:21:53 +0000",
+      "resumo": "Professores da educação básica, das redes pública e privada, podem inscrever projetos pedagógicos baseados na metodologia STEAM no edital Liga STEAM 2027. Serão selecionadas sete iniciativas, com fina"
+    }
+  ],
+  "pautas": [
+    {
+      "nicho": "Quintal e Área Externa",
+      "nicho_key": "quintal",
+      "prioridade": true,
+      "termo_base": "deck de piscina de madeira",
+      "seed": "deck de madeira",
+      "score": 100.0,
+      "urgencia": "🔥 Alta",
+      "titulos": {
+        "lista": [
+          "20 ideias de deck de piscina de madeira para transformar o quintal gastando pouco",
+          "Deck de piscina de madeira: 20 inspirações reais para copiar neste fim de semana",
+          "20 erros em deck de piscina de madeira que deixam a área externa sem graça (e como evitar)"
+        ],
+        "como_fazer": [
+          "Como fazer deck de piscina de madeira: passo a passo com materiais e custo estimado",
+          "Deck de piscina de madeira: guia completo para planejar, montar e manter em 2026",
+          "Deck de piscina de madeira sem obra grande: como fazer em casa com pouco espaço"
+        ],
+        "tendencia": [
+          "Por que deck de piscina de madeira virou tendência nas casas brasileiras em 2026",
+          "Deck de piscina de madeira: o que está em alta em quintais e áreas de lazer agora",
+          "Deck de piscina de madeira em 2026: ideias que estão bombando nas redes"
+        ]
+      },
+      "formato_recomendado": "Lista",
+      "tamanho": "1.800 a 2.500 palavras",
+      "imagem": "Foto real relacionada a 'deck de piscina de madeira' — sem texto, alta resolução",
+      "dicas_discover": [
+        "Publique de manhã (7h–9h BRT) — pico de abertura do Discover",
+        "Imagem mínima 1200×628 px, sem texto sobreposto",
+        "Título entre 50–70 caracteres — ideal para o cartão do Discover",
+        "Foto real de quintal ou área de lazer (antes/depois) tem CTR muito maior que render",
+        "Inclua custo e tamanho no título (ex: 'quintal de 20 m² por menos de R$ 1.000')",
+        "Liste materiais e medidas — quem busca cauda longa quer executar, não só se inspirar"
+      ]
+    },
+    {
+      "nicho": "Quintal e Área Externa",
+      "nicho_key": "quintal",
+      "prioridade": true,
+      "termo_base": "telha transparente para pergolado",
+      "seed": "pergolado",
+      "score": 80.0,
+      "urgencia": "🔥 Alta",
+      "titulos": {
+        "lista": [
+          "20 ideias de telha transparente para pergolado para transformar o quintal gastando pouco",
+          "Telha transparente para pergolado: 20 inspirações reais para copiar neste fim de semana",
+          "20 erros em telha transparente para pergolado que deixam a área externa sem graça (e como evitar)"
+        ],
+        "como_fazer": [
+          "Como fazer telha transparente para pergolado: passo a passo com materiais e custo estimado",
+          "Telha transparente para pergolado: guia completo para planejar, montar e manter em 2026",
+          "Telha transparente para pergolado sem obra grande: como fazer em casa com pouco espaço"
+        ],
+        "tendencia": [
+          "Por que telha transparente para pergolado virou tendência nas casas brasileiras em 2026",
+          "Telha transparente para pergolado: o que está em alta em quintais e áreas de lazer agora",
+          "Telha transparente para pergolado em 2026: ideias que estão bombando nas redes"
+        ]
+      },
+      "formato_recomendado": "Lista",
+      "tamanho": "1.800 a 2.500 palavras",
+      "imagem": "Foto real relacionada a 'telha transparente para pergolado' — sem texto, alta resolução",
+      "dicas_discover": [
+        "Publique de manhã (7h–9h BRT) — pico de abertura do Discover",
+        "Imagem mínima 1200×628 px, sem texto sobreposto",
+        "Título entre 50–70 caracteres — ideal para o cartão do Discover",
+        "Foto real de quintal ou área de lazer (antes/depois) tem CTR muito maior que render",
+        "Inclua custo e tamanho no título (ex: 'quintal de 20 m² por menos de R$ 1.000')",
+        "Liste materiais e medidas — quem busca cauda longa quer executar, não só se inspirar"
+      ]
+    },
+    {
+      "nicho": "Quintal e Área Externa",
+      "nicho_key": "quintal",
+      "prioridade": true,
+      "termo_base": "cadeiras para área externa chuva e sol",
+      "seed": "área externa",
+      "score": 80.0,
+      "urgencia": "🔥 Alta",
+      "titulos": {
+        "lista": [
+          "20 ideias de cadeiras para área externa chuva e sol para transformar o quintal gastando pouco",
+          "Cadeiras para área externa chuva e sol: 20 inspirações reais para copiar neste fim de semana",
+          "20 erros em cadeiras para área externa chuva e sol que deixam a área externa sem graça (e como evitar)"
+        ],
+        "como_fazer": [
+          "Como fazer cadeiras para área externa chuva e sol: passo a passo com materiais e custo estimado",
+          "Cadeiras para área externa chuva e sol: guia completo para planejar, montar e manter em 2026",
+          "Cadeiras para área externa chuva e sol sem obra grande: como fazer em casa com pouco espaço"
+        ],
+        "tendencia": [
+          "Por que cadeiras para área externa chuva e sol virou tendência nas casas brasileiras em 2026",
+          "Cadeiras para área externa chuva e sol: o que está em alta em quintais e áreas de lazer agora",
+          "Cadeiras para área externa chuva e sol em 2026: ideias que estão bombando nas redes"
+        ]
+      },
+      "formato_recomendado": "Lista",
+      "tamanho": "1.800 a 2.500 palavras",
+      "imagem": "Foto real relacionada a 'cadeiras para área externa chuva e sol' — sem texto, alta resolução",
+      "dicas_discover": [
+        "Publique de manhã (7h–9h BRT) — pico de abertura do Discover",
+        "Imagem mínima 1200×628 px, sem texto sobreposto",
+        "Título entre 50–70 caracteres — ideal para o cartão do Discover",
+        "Foto real de quintal ou área de lazer (antes/depois) tem CTR muito maior que render",
+        "Inclua custo e tamanho no título (ex: 'quintal de 20 m² por menos de R$ 1.000')",
+        "Liste materiais e medidas — quem busca cauda longa quer executar, não só se inspirar"
+      ]
+    },
+    {
+      "nicho": "Quintal e Área Externa",
+      "nicho_key": "quintal",
+      "prioridade": true,
+      "termo_base": "gazebo leroy merlin",
+      "seed": "gazebo",
+      "score": 75.0,
+      "urgencia": "🔥 Alta",
+      "titulos": {
+        "lista": [
+          "20 ideias de gazebo leroy merlin para transformar o quintal gastando pouco",
+          "Gazebo leroy merlin: 20 inspirações reais para copiar neste fim de semana",
+          "20 erros em gazebo leroy merlin que deixam a área externa sem graça (e como evitar)"
+        ],
+        "como_fazer": [
+          "Como fazer gazebo leroy merlin: passo a passo com materiais e custo estimado",
+          "Gazebo leroy merlin: guia completo para planejar, montar e manter em 2026",
+          "Gazebo leroy merlin sem obra grande: como fazer em casa com pouco espaço"
+        ],
+        "tendencia": [
+          "Por que gazebo leroy merlin virou tendência nas casas brasileiras em 2026",
+          "Gazebo leroy merlin: o que está em alta em quintais e áreas de lazer agora",
+          "Gazebo leroy merlin em 2026: ideias que estão bombando nas redes"
+        ]
+      },
+      "formato_recomendado": "Lista",
+      "tamanho": "1.800 a 2.500 palavras",
+      "imagem": "Foto real relacionada a 'gazebo leroy merlin' — sem texto, alta resolução",
+      "dicas_discover": [
+        "Publique de manhã (7h–9h BRT) — pico de abertura do Discover",
+        "Imagem mínima 1200×628 px, sem texto sobreposto",
+        "Título entre 50–70 caracteres — ideal para o cartão do Discover",
+        "Foto real de quintal ou área de lazer (antes/depois) tem CTR muito maior que render",
+        "Inclua custo e tamanho no título (ex: 'quintal de 20 m² por menos de R$ 1.000')",
+        "Liste materiais e medidas — quem busca cauda longa quer executar, não só se inspirar"
+      ]
+    },
+    {
+      "nicho": "Quintal e Área Externa",
+      "nicho_key": "quintal",
+      "prioridade": true,
+      "termo_base": "casa pequena com piscina",
+      "seed": "piscina pequena",
+      "score": 66.0,
+      "urgencia": "⬆️ Média",
+      "titulos": {
+        "lista": [
+          "15 ideias de casa pequena com piscina para transformar o quintal gastando pouco",
+          "Casa pequena com piscina: 15 inspirações reais para copiar neste fim de semana",
+          "15 erros em casa pequena com piscina que deixam a área externa sem graça (e como evitar)"
+        ],
+        "como_fazer": [
+          "Como fazer casa pequena com piscina: passo a passo com materiais e custo estimado",
+          "Casa pequena com piscina: guia completo para planejar, montar e manter em 2026",
+          "Casa pequena com piscina sem obra grande: como fazer em casa com pouco espaço"
+        ],
+        "tendencia": [
+          "Por que casa pequena com piscina virou tendência nas casas brasileiras em 2026",
+          "Casa pequena com piscina: o que está em alta em quintais e áreas de lazer agora",
+          "Casa pequena com piscina em 2026: ideias que estão bombando nas redes"
+        ]
+      },
+      "formato_recomendado": "Lista",
+      "tamanho": "1.800 a 2.500 palavras",
+      "imagem": "Foto real relacionada a 'casa pequena com piscina' — sem texto, alta resolução",
+      "dicas_discover": [
+        "Publique de manhã (7h–9h BRT) — pico de abertura do Discover",
+        "Imagem mínima 1200×628 px, sem texto sobreposto",
+        "Título entre 50–70 caracteres — ideal para o cartão do Discover",
+        "Foto real de quintal ou área de lazer (antes/depois) tem CTR muito maior que render",
+        "Inclua custo e tamanho no título (ex: 'quintal de 20 m² por menos de R$ 1.000')",
+        "Liste materiais e medidas — quem busca cauda longa quer executar, não só se inspirar"
+      ]
+    },
+    {
+      "nicho": "Quintal e Área Externa",
+      "nicho_key": "quintal",
+      "prioridade": true,
+      "termo_base": "como fazer cerca viva com ora pro nobis",
+      "seed": "cerca viva",
+      "score": 60.0,
+      "urgencia": "⬆️ Média",
+      "titulos": {
+        "lista": [
+          "15 ideias de como fazer cerca viva com ora pro nobis para transformar o quintal gastando pouco",
+          "Como fazer cerca viva com ora pro nobis: 15 inspirações reais para copiar neste fim de semana",
+          "15 erros em como fazer cerca viva com ora pro nobis que deixam a área externa sem graça (e como evitar)"
+        ],
+        "como_fazer": [
+          "Como fazer como fazer cerca viva com ora pro nobis: passo a passo com materiais e custo estimado",
+          "Como fazer cerca viva com ora pro nobis: guia completo para planejar, montar e manter em 2026",
+          "Como fazer cerca viva com ora pro nobis sem obra grande: como fazer em casa com pouco espaço"
+        ],
+        "tendencia": [
+          "Por que como fazer cerca viva com ora pro nobis virou tendência nas casas brasileiras em 2026",
+          "Como fazer cerca viva com ora pro nobis: o que está em alta em quintais e áreas de lazer agora",
+          "Como fazer cerca viva com ora pro nobis em 2026: ideias que estão bombando nas redes"
+        ]
+      },
+      "formato_recomendado": "Lista",
+      "tamanho": "1.800 a 2.500 palavras",
+      "imagem": "Foto real relacionada a 'como fazer cerca viva com ora pro nobis' — sem texto, alta resolução",
+      "dicas_discover": [
+        "Publique de manhã (7h–9h BRT) — pico de abertura do Discover",
+        "Imagem mínima 1200×628 px, sem texto sobreposto",
+        "Título entre 50–70 caracteres — ideal para o cartão do Discover",
+        "Foto real de quintal ou área de lazer (antes/depois) tem CTR muito maior que render",
+        "Inclua custo e tamanho no título (ex: 'quintal de 20 m² por menos de R$ 1.000')",
+        "Liste materiais e medidas — quem busca cauda longa quer executar, não só se inspirar"
+      ]
+    },
+    {
+      "nicho": "Quintal e Área Externa",
+      "nicho_key": "quintal",
+      "prioridade": true,
+      "termo_base": "área gourmet pequena",
+      "seed": "área gourmet",
+      "score": 37.0,
+      "urgencia": "⬆️ Média",
+      "titulos": {
+        "lista": [
+          "15 ideias de área gourmet pequena para transformar o quintal gastando pouco",
+          "Área gourmet pequena: 15 inspirações reais para copiar neste fim de semana",
+          "15 erros em área gourmet pequena que deixam a área externa sem graça (e como evitar)"
+        ],
+        "como_fazer": [
+          "Como fazer área gourmet pequena: passo a passo com materiais e custo estimado",
+          "Área gourmet pequena: guia completo para planejar, montar e manter em 2026",
+          "Área gourmet pequena sem obra grande: como fazer em casa com pouco espaço"
+        ],
+        "tendencia": [
+          "Por que área gourmet pequena virou tendência nas casas brasileiras em 2026",
+          "Área gourmet pequena: o que está em alta em quintais e áreas de lazer agora",
+          "Área gourmet pequena em 2026: ideias que estão bombando nas redes"
+        ]
+      },
+      "formato_recomendado": "Como fazer",
+      "tamanho": "1.800 a 2.500 palavras",
+      "imagem": "Foto real relacionada a 'área gourmet pequena' — sem texto, alta resolução",
+      "dicas_discover": [
+        "Publique de manhã (7h–9h BRT) — pico de abertura do Discover",
+        "Imagem mínima 1200×628 px, sem texto sobreposto",
+        "Título entre 50–70 caracteres — ideal para o cartão do Discover",
+        "Foto real de quintal ou área de lazer (antes/depois) tem CTR muito maior que render",
+        "Inclua custo e tamanho no título (ex: 'quintal de 20 m² por menos de R$ 1.000')",
+        "Liste materiais e medidas — quem busca cauda longa quer executar, não só se inspirar"
+      ]
+    },
+    {
+      "nicho": "Quintal e Área Externa",
+      "nicho_key": "quintal",
+      "prioridade": true,
+      "termo_base": "área de lazer",
+      "seed": "área de lazer",
+      "score": 33.3,
+      "urgencia": "⬆️ Média",
+      "titulos": {
+        "lista": [
+          "15 ideias de área de lazer para transformar o quintal gastando pouco",
+          "Área de lazer: 15 inspirações reais para copiar neste fim de semana",
+          "15 erros em área de lazer que deixam a área externa sem graça (e como evitar)"
+        ],
+        "como_fazer": [
+          "Como fazer área de lazer: passo a passo com materiais e custo estimado",
+          "Área de lazer: guia completo para planejar, montar e manter em 2026",
+          "Área de lazer sem obra grande: como fazer em casa com pouco espaço"
+        ],
+        "tendencia": [
+          "Por que área de lazer virou tendência nas casas brasileiras em 2026",
+          "Área de lazer: o que está em alta em quintais e áreas de lazer agora",
+          "Área de lazer em 2026: ideias que estão bombando nas redes"
+        ]
+      },
+      "formato_recomendado": "Como fazer",
+      "tamanho": "1.800 a 2.500 palavras",
+      "imagem": "Foto real relacionada a 'área de lazer' — sem texto, alta resolução",
+      "dicas_discover": [
+        "Publique de manhã (7h–9h BRT) — pico de abertura do Discover",
+        "Imagem mínima 1200×628 px, sem texto sobreposto",
+        "Título entre 50–70 caracteres — ideal para o cartão do Discover",
+        "Foto real de quintal ou área de lazer (antes/depois) tem CTR muito maior que render",
+        "Inclua custo e tamanho no título (ex: 'quintal de 20 m² por menos de R$ 1.000')",
+        "Liste materiais e medidas — quem busca cauda longa quer executar, não só se inspirar"
+      ]
+    },
+    {
+      "nicho": "Jardinagem",
+      "nicho_key": "jardinagem",
+      "prioridade": false,
+      "termo_base": "flor do deserto",
+      "seed": "rosa do deserto",
+      "score": 100.0,
+      "urgencia": "🔥 Alta",
+      "titulos": {
+        "lista": [
+          "20 dicas de flor do deserto para quem está começando do zero",
+          "20 erros em flor do deserto que matam suas plantas (evite estes)",
+          "20 ideias de flor do deserto baratas para fazer neste fim de semana"
+        ],
+        "como_fazer": [
+          "Como fazer flor do deserto em casa: passo a passo para iniciantes",
+          "Flor do deserto: o guia definitivo para 2026",
+          "Tudo sobre flor do deserto: dicas, cuidados e erros comuns"
+        ],
+        "tendencia": [
+          "Por que flor do deserto virou febre nas redes sociais",
+          "Flor do deserto: a tendência que domina os jardins em 2026",
+          "Flor do deserto em alta: como aproveitar essa onda agora"
+        ]
+      },
+      "formato_recomendado": "Lista",
+      "tamanho": "1.800 a 2.500 palavras",
+      "imagem": "Foto real relacionada a 'flor do deserto' — sem texto, alta resolução",
+      "dicas_discover": [
+        "Publique de manhã (7h–9h BRT) — pico de abertura do Discover",
+        "Imagem mínima 1200×628 px, sem texto sobreposto",
+        "Título entre 50–70 caracteres — ideal para o cartão do Discover",
+        "Foto do resultado final (planta/jardim bonito) gera mais cliques",
+        "Inclua custo estimado (ex: 'por menos de R$30') — alto CTR"
+      ]
+    },
+    {
+      "nicho": "Decoração",
+      "nicho_key": "decoracao",
+      "prioridade": false,
+      "termo_base": "dia das mães 2027",
+      "seed": "dia das mães",
+      "score": 100.0,
+      "urgencia": "🔥 Alta",
+      "titulos": {
+        "lista": [
+          "20 ideias de dia das mães 2027 para fazer em casa (com molde grátis)",
+          "20 modelos de dia das mães 2027 para imprimir e usar agora",
+          "20 inspirações de dia das mães 2027 que todo mundo está buscando"
+        ],
+        "como_fazer": [
+          "Como fazer dia das mães 2027: passo a passo fácil para iniciantes",
+          "Dia das mães 2027: como criar em casa sem gastar muito",
+          "Tudo sobre dia das mães 2027 em 2026: moldes, ideias e tutoriais"
+        ],
+        "tendencia": [
+          "Por que dia das mães 2027 está entre as buscas mais quentes do Brasil",
+          "Dia das mães 2027: as tendências que dominam em 2026",
+          "Dia das mães 2027 em 2026: o que está em alta e como aproveitar"
+        ]
+      },
+      "formato_recomendado": "Lista",
+      "tamanho": "1.800 a 2.500 palavras",
+      "imagem": "Foto real relacionada a 'dia das mães 2027' — sem texto, alta resolução",
+      "dicas_discover": [
+        "Publique de manhã (7h–9h BRT) — pico de abertura do Discover",
+        "Imagem mínima 1200×628 px, sem texto sobreposto",
+        "Título entre 50–70 caracteres — ideal para o cartão do Discover",
+        "Imagem antes/depois tem CTR 40% maior no Discover",
+        "Mostre ambiente real, não renderização — mais engajamento"
+      ]
+    },
+    {
+      "nicho": "Pet",
+      "nicho_key": "pet",
+      "prioridade": false,
+      "termo_base": "vitamina para pelo de cachorro",
+      "seed": "vitamina para cachorro",
+      "score": 100.0,
+      "urgencia": "🔥 Alta",
+      "titulos": {
+        "lista": [
+          "20 sinais de que seu cachorro precisa de vitamina para pelo de cachorro",
+          "20 benefícios de vitamina para pelo de cachorro que todo tutor deveria conhecer",
+          "20 dúvidas sobre vitamina para pelo de cachorro respondidas por veterinários"
+        ],
+        "como_fazer": [
+          "Como usar vitamina para pelo de cachorro no seu cachorro: guia completo para tutores",
+          "Vitamina para pelo de cachorro: o que é, para que serve e como escolher o melhor",
+          "Tudo sobre vitamina para pelo de cachorro: dosagem, benefícios e cuidados em 2026"
+        ],
+        "tendencia": [
+          "Por que vitamina para pelo de cachorro está entre as buscas mais quentes de tutores de pets",
+          "Vitamina para pelo de cachorro: o que os veterinários estão recomendando em 2026",
+          "Vitamina para pelo de cachorro em alta: como isso pode transformar a saúde do seu cachorro"
+        ]
+      },
+      "formato_recomendado": "Lista",
+      "tamanho": "1.800 a 2.500 palavras",
+      "imagem": "Foto real relacionada a 'vitamina para pelo de cachorro' — sem texto, alta resolução",
+      "dicas_discover": [
+        "Publique de manhã (7h–9h BRT) — pico de abertura do Discover",
+        "Imagem mínima 1200×628 px, sem texto sobreposto",
+        "Título entre 50–70 caracteres — ideal para o cartão do Discover",
+        "Foto de cachorro real (não ilustração) aumenta CTR significativamente",
+        "Mencione raça ou porte no título quando possível — aumenta clique qualificado"
+      ]
+    },
+    {
+      "nicho": "Pet",
+      "nicho_key": "pet",
+      "prioridade": false,
+      "termo_base": "para que serve probiótico para cachorro",
+      "seed": "probiótico para cachorro",
+      "score": 100.0,
+      "urgencia": "🔥 Alta",
+      "titulos": {
+        "lista": [
+          "20 sinais de que seu cachorro precisa de para que serve probiótico para cachorro",
+          "20 benefícios de para que serve probiótico para cachorro que todo tutor deveria conhecer",
+          "20 dúvidas sobre para que serve probiótico para cachorro respondidas por veterinários"
+        ],
+        "como_fazer": [
+          "Como usar para que serve probiótico para cachorro no seu cachorro: guia completo para tutores",
+          "Para que serve probiótico para cachorro: o que é, para que serve e como escolher o melhor",
+          "Tudo sobre para que serve probiótico para cachorro: dosagem, benefícios e cuidados em 2026"
+        ],
+        "tendencia": [
+          "Por que para que serve probiótico para cachorro está entre as buscas mais quentes de tutores de pets",
+          "Para que serve probiótico para cachorro: o que os veterinários estão recomendando em 2026",
+          "Para que serve probiótico para cachorro em alta: como isso pode transformar a saúde do seu cachorro"
+        ]
+      },
+      "formato_recomendado": "Lista",
+      "tamanho": "1.800 a 2.500 palavras",
+      "imagem": "Foto real relacionada a 'para que serve probiótico para cachorro' — sem texto, alta resolução",
+      "dicas_discover": [
+        "Publique de manhã (7h–9h BRT) — pico de abertura do Discover",
+        "Imagem mínima 1200×628 px, sem texto sobreposto",
+        "Título entre 50–70 caracteres — ideal para o cartão do Discover",
+        "Foto de cachorro real (não ilustração) aumenta CTR significativamente",
+        "Mencione raça ou porte no título quando possível — aumenta clique qualificado"
+      ]
+    },
+    {
+      "nicho": "Desenvolvimento Infantil",
+      "nicho_key": "desenvolvimento",
+      "prioridade": false,
+      "termo_base": "sintomas de ansiedade em crianças",
+      "seed": "ansiedade em crianças",
+      "score": 100.0,
+      "urgencia": "🔥 Alta",
+      "titulos": {
+        "lista": [
+          "20 sinais de sintomas de ansiedade em crianças que todo pai precisa conhecer",
+          "20 atividades para estimular sintomas de ansiedade em crianças em casa (sem precisar de terapeuta)",
+          "20 formas de ajudar seu filho com sintomas de ansiedade em crianças a partir de hoje"
+        ],
+        "como_fazer": [
+          "Como ajudar seu filho com sintomas de ansiedade em crianças: guia completo para pais",
+          "Sintomas de ansiedade em crianças: o que é, como identificar e o que fazer em 2026",
+          "Como estimular sintomas de ansiedade em crianças no seu filho: passo a passo para pais"
+        ],
+        "tendencia": [
+          "Por que cada vez mais pais estão buscando sobre sintomas de ansiedade em crianças",
+          "Sintomas de ansiedade em crianças: o que as pesquisas mais recentes dizem em 2026",
+          "Sintomas de ansiedade em crianças em 2026: novas descobertas e como isso afeta seu filho"
+        ]
+      },
+      "formato_recomendado": "Lista",
+      "tamanho": "1.800 a 2.500 palavras",
+      "imagem": "Foto real relacionada a 'sintomas de ansiedade em crianças' — sem texto, alta resolução",
+      "dicas_discover": [
+        "Publique de manhã (7h–9h BRT) — pico de abertura do Discover",
+        "Imagem mínima 1200×628 px, sem texto sobreposto",
+        "Título entre 50–70 caracteres — ideal para o cartão do Discover",
+        "Foto real de pai/mãe com filho tem CTR maior que ilustração",
+        "Mencione a faixa etária no título — pais buscam por idade específica do filho"
+      ]
+    },
+    {
+      "nicho": "Jardinagem",
+      "nicho_key": "jardinagem",
+      "prioridade": false,
+      "termo_base": "aloe vera e babosa é a mesma coisa",
+      "seed": "babosa",
+      "score": 80.0,
+      "urgencia": "🔥 Alta",
+      "titulos": {
+        "lista": [
+          "20 dicas de aloe vera e babosa é a mesma coisa para quem está começando do zero",
+          "20 erros em aloe vera e babosa é a mesma coisa que matam suas plantas (evite estes)",
+          "20 ideias de aloe vera e babosa é a mesma coisa baratas para fazer neste fim de semana"
+        ],
+        "como_fazer": [
+          "Como fazer aloe vera e babosa é a mesma coisa em casa: passo a passo para iniciantes",
+          "Aloe vera e babosa é a mesma coisa: o guia definitivo para 2026",
+          "Tudo sobre aloe vera e babosa é a mesma coisa: dicas, cuidados e erros comuns"
+        ],
+        "tendencia": [
+          "Por que aloe vera e babosa é a mesma coisa virou febre nas redes sociais",
+          "Aloe vera e babosa é a mesma coisa: a tendência que domina os jardins em 2026",
+          "Aloe vera e babosa é a mesma coisa em alta: como aproveitar essa onda agora"
+        ]
+      },
+      "formato_recomendado": "Lista",
+      "tamanho": "1.800 a 2.500 palavras",
+      "imagem": "Foto real relacionada a 'aloe vera e babosa é a mesma coisa' — sem texto, alta resolução",
+      "dicas_discover": [
+        "Publique de manhã (7h–9h BRT) — pico de abertura do Discover",
+        "Imagem mínima 1200×628 px, sem texto sobreposto",
+        "Título entre 50–70 caracteres — ideal para o cartão do Discover",
+        "Foto do resultado final (planta/jardim bonito) gera mais cliques",
+        "Inclua custo estimado (ex: 'por menos de R$30') — alto CTR"
+      ]
+    },
+    {
+      "nicho": "Jardinagem",
+      "nicho_key": "jardinagem",
+      "prioridade": false,
+      "termo_base": "como plantar girassol na terra",
+      "seed": "como plantar",
+      "score": 80.0,
+      "urgencia": "🔥 Alta",
+      "titulos": {
+        "lista": [
+          "20 dicas de como plantar girassol na terra para quem está começando do zero",
+          "20 erros em como plantar girassol na terra que matam suas plantas (evite estes)",
+          "20 ideias de como plantar girassol na terra baratas para fazer neste fim de semana"
+        ],
+        "como_fazer": [
+          "Como fazer como plantar girassol na terra em casa: passo a passo para iniciantes",
+          "Como plantar girassol na terra: o guia definitivo para 2026",
+          "Tudo sobre como plantar girassol na terra: dicas, cuidados e erros comuns"
+        ],
+        "tendencia": [
+          "Por que como plantar girassol na terra virou febre nas redes sociais",
+          "Como plantar girassol na terra: a tendência que domina os jardins em 2026",
+          "Como plantar girassol na terra em alta: como aproveitar essa onda agora"
+        ]
+      },
+      "formato_recomendado": "Lista",
+      "tamanho": "1.800 a 2.500 palavras",
+      "imagem": "Foto real relacionada a 'como plantar girassol na terra' — sem texto, alta resolução",
+      "dicas_discover": [
+        "Publique de manhã (7h–9h BRT) — pico de abertura do Discover",
+        "Imagem mínima 1200×628 px, sem texto sobreposto",
+        "Título entre 50–70 caracteres — ideal para o cartão do Discover",
+        "Foto do resultado final (planta/jardim bonito) gera mais cliques",
+        "Inclua custo estimado (ex: 'por menos de R$30') — alto CTR"
+      ]
+    },
+    {
+      "nicho": "Jardinagem",
+      "nicho_key": "jardinagem",
+      "prioridade": false,
+      "termo_base": "como fazer licor de jabuticaba caseiro",
+      "seed": "jabuticaba",
+      "score": 80.0,
+      "urgencia": "🔥 Alta",
+      "titulos": {
+        "lista": [
+          "20 dicas de como fazer licor de jabuticaba caseiro para quem está começando do zero",
+          "20 erros em como fazer licor de jabuticaba caseiro que matam suas plantas (evite estes)",
+          "20 ideias de como fazer licor de jabuticaba caseiro baratas para fazer neste fim de semana"
+        ],
+        "como_fazer": [
+          "Como fazer como fazer licor de jabuticaba caseiro em casa: passo a passo para iniciantes",
+          "Como fazer licor de jabuticaba caseiro: o guia definitivo para 2026",
+          "Tudo sobre como fazer licor de jabuticaba caseiro: dicas, cuidados e erros comuns"
+        ],
+        "tendencia": [
+          "Por que como fazer licor de jabuticaba caseiro virou febre nas redes sociais",
+          "Como fazer licor de jabuticaba caseiro: a tendência que domina os jardins em 2026",
+          "Como fazer licor de jabuticaba caseiro em alta: como aproveitar essa onda agora"
+        ]
+      },
+      "formato_recomendado": "Lista",
+      "tamanho": "1.800 a 2.500 palavras",
+      "imagem": "Foto real relacionada a 'como fazer licor de jabuticaba caseiro' — sem texto, alta resolução",
+      "dicas_discover": [
+        "Publique de manhã (7h–9h BRT) — pico de abertura do Discover",
+        "Imagem mínima 1200×628 px, sem texto sobreposto",
+        "Título entre 50–70 caracteres — ideal para o cartão do Discover",
+        "Foto do resultado final (planta/jardim bonito) gera mais cliques",
+        "Inclua custo estimado (ex: 'por menos de R$30') — alto CTR"
+      ]
+    },
+    {
+      "nicho": "Jardinagem",
+      "nicho_key": "jardinagem",
+      "prioridade": false,
+      "termo_base": "como fazer muda de bougainville com galho",
+      "seed": "como fazer muda",
+      "score": 80.0,
+      "urgencia": "🔥 Alta",
+      "titulos": {
+        "lista": [
+          "20 dicas de como fazer muda de bougainville com galho para quem está começando do zero",
+          "20 erros em como fazer muda de bougainville com galho que matam suas plantas (evite estes)",
+          "20 ideias de como fazer muda de bougainville com galho baratas para fazer neste fim de semana"
+        ],
+        "como_fazer": [
+          "Como fazer como fazer muda de bougainville com galho em casa: passo a passo para iniciantes",
+          "Como fazer muda de bougainville com galho: o guia definitivo para 2026",
+          "Tudo sobre como fazer muda de bougainville com galho: dicas, cuidados e erros comuns"
+        ],
+        "tendencia": [
+          "Por que como fazer muda de bougainville com galho virou febre nas redes sociais",
+          "Como fazer muda de bougainville com galho: a tendência que domina os jardins em 2026",
+          "Como fazer muda de bougainville com galho em alta: como aproveitar essa onda agora"
+        ]
+      },
+      "formato_recomendado": "Lista",
+      "tamanho": "1.800 a 2.500 palavras",
+      "imagem": "Foto real relacionada a 'como fazer muda de bougainville com galho' — sem texto, alta resolução",
+      "dicas_discover": [
+        "Publique de manhã (7h–9h BRT) — pico de abertura do Discover",
+        "Imagem mínima 1200×628 px, sem texto sobreposto",
+        "Título entre 50–70 caracteres — ideal para o cartão do Discover",
+        "Foto do resultado final (planta/jardim bonito) gera mais cliques",
+        "Inclua custo estimado (ex: 'por menos de R$30') — alto CTR"
+      ]
+    },
+    {
+      "nicho": "Decoração",
+      "nicho_key": "decoracao",
+      "prioridade": false,
+      "termo_base": "ofício da imaculada conceição pdf completo e com letras bem grandes",
+      "seed": "letras",
+      "score": 80.0,
+      "urgencia": "🔥 Alta",
+      "titulos": {
+        "lista": [
+          "20 ideias de ofício da imaculada conceição pdf completo e com letras bem grandes para fazer em casa (com molde grátis)",
+          "20 modelos de ofício da imaculada conceição pdf completo e com letras bem grandes para imprimir e usar agora",
+          "20 inspirações de ofício da imaculada conceição pdf completo e com letras bem grandes que todo mundo está buscando"
+        ],
+        "como_fazer": [
+          "Como fazer ofício da imaculada conceição pdf completo e com letras bem grandes: passo a passo fácil para iniciantes",
+          "Ofício da imaculada conceição pdf completo e com letras bem grandes: como criar em casa sem gastar muito",
+          "Tudo sobre ofício da imaculada conceição pdf completo e com letras bem grandes em 2026: moldes, ideias e tutoriais"
+        ],
+        "tendencia": [
+          "Por que ofício da imaculada conceição pdf completo e com letras bem grandes está entre as buscas mais quentes do Brasil",
+          "Ofício da imaculada conceição pdf completo e com letras bem grandes: as tendências que dominam em 2026",
+          "Ofício da imaculada conceição pdf completo e com letras bem grandes em 2026: o que está em alta e como aproveitar"
+        ]
+      },
+      "formato_recomendado": "Lista",
+      "tamanho": "1.800 a 2.500 palavras",
+      "imagem": "Foto real relacionada a 'ofício da imaculada conceição pdf completo e com letras bem grandes' — sem texto, alta resolução",
+      "dicas_discover": [
+        "Publique de manhã (7h–9h BRT) — pico de abertura do Discover",
+        "Imagem mínima 1200×628 px, sem texto sobreposto",
+        "Título entre 50–70 caracteres — ideal para o cartão do Discover",
+        "Imagem antes/depois tem CTR 40% maior no Discover",
+        "Mostre ambiente real, não renderização — mais engajamento"
+      ]
+    },
+    {
+      "nicho": "Decoração",
+      "nicho_key": "decoracao",
+      "prioridade": false,
+      "termo_base": "filme de natal 2026",
+      "seed": "natal",
+      "score": 80.0,
+      "urgencia": "🔥 Alta",
+      "titulos": {
+        "lista": [
+          "20 ideias de filme de natal 2026 para fazer em casa (com molde grátis)",
+          "20 modelos de filme de natal 2026 para imprimir e usar agora",
+          "20 inspirações de filme de natal 2026 que todo mundo está buscando"
+        ],
+        "como_fazer": [
+          "Como fazer filme de natal 2026: passo a passo fácil para iniciantes",
+          "Filme de natal 2026: como criar em casa sem gastar muito",
+          "Tudo sobre filme de natal 2026 em 2026: moldes, ideias e tutoriais"
+        ],
+        "tendencia": [
+          "Por que filme de natal 2026 está entre as buscas mais quentes do Brasil",
+          "Filme de natal 2026: as tendências que dominam em 2026",
+          "Filme de natal 2026 em 2026: o que está em alta e como aproveitar"
+        ]
+      },
+      "formato_recomendado": "Lista",
+      "tamanho": "1.800 a 2.500 palavras",
+      "imagem": "Foto real relacionada a 'filme de natal 2026' — sem texto, alta resolução",
+      "dicas_discover": [
+        "Publique de manhã (7h–9h BRT) — pico de abertura do Discover",
+        "Imagem mínima 1200×628 px, sem texto sobreposto",
+        "Título entre 50–70 caracteres — ideal para o cartão do Discover",
+        "Imagem antes/depois tem CTR 40% maior no Discover",
+        "Mostre ambiente real, não renderização — mais engajamento"
+      ]
+    },
+    {
+      "nicho": "Decoração",
+      "nicho_key": "decoracao",
+      "prioridade": false,
+      "termo_base": "carta molde new ace",
+      "seed": "molde",
+      "score": 80.0,
+      "urgencia": "🔥 Alta",
+      "titulos": {
+        "lista": [
+          "20 ideias de carta molde new ace para fazer em casa (com molde grátis)",
+          "20 modelos de carta molde new ace para imprimir e usar agora",
+          "20 inspirações de carta molde new ace que todo mundo está buscando"
+        ],
+        "como_fazer": [
+          "Como fazer carta molde new ace: passo a passo fácil para iniciantes",
+          "Carta molde new ace: como criar em casa sem gastar muito",
+          "Tudo sobre carta molde new ace em 2026: moldes, ideias e tutoriais"
+        ],
+        "tendencia": [
+          "Por que carta molde new ace está entre as buscas mais quentes do Brasil",
+          "Carta molde new ace: as tendências que dominam em 2026",
+          "Carta molde new ace em 2026: o que está em alta e como aproveitar"
+        ]
+      },
+      "formato_recomendado": "Lista",
+      "tamanho": "1.800 a 2.500 palavras",
+      "imagem": "Foto real relacionada a 'carta molde new ace' — sem texto, alta resolução",
+      "dicas_discover": [
+        "Publique de manhã (7h–9h BRT) — pico de abertura do Discover",
+        "Imagem mínima 1200×628 px, sem texto sobreposto",
+        "Título entre 50–70 caracteres — ideal para o cartão do Discover",
+        "Imagem antes/depois tem CTR 40% maior no Discover",
+        "Mostre ambiente real, não renderização — mais engajamento"
+      ]
+    },
+    {
+      "nicho": "Decoração",
+      "nicho_key": "decoracao",
+      "prioridade": false,
+      "termo_base": "o homem da máscara de ferro",
+      "seed": "máscara",
+      "score": 80.0,
+      "urgencia": "🔥 Alta",
+      "titulos": {
+        "lista": [
+          "20 ideias de o homem da máscara de ferro para fazer em casa (com molde grátis)",
+          "20 modelos de o homem da máscara de ferro para imprimir e usar agora",
+          "20 inspirações de o homem da máscara de ferro que todo mundo está buscando"
+        ],
+        "como_fazer": [
+          "Como fazer o homem da máscara de ferro: passo a passo fácil para iniciantes",
+          "O homem da máscara de ferro: como criar em casa sem gastar muito",
+          "Tudo sobre o homem da máscara de ferro em 2026: moldes, ideias e tutoriais"
+        ],
+        "tendencia": [
+          "Por que o homem da máscara de ferro está entre as buscas mais quentes do Brasil",
+          "O homem da máscara de ferro: as tendências que dominam em 2026",
+          "O homem da máscara de ferro em 2026: o que está em alta e como aproveitar"
+        ]
+      },
+      "formato_recomendado": "Lista",
+      "tamanho": "1.800 a 2.500 palavras",
+      "imagem": "Foto real relacionada a 'o homem da máscara de ferro' — sem texto, alta resolução",
+      "dicas_discover": [
+        "Publique de manhã (7h–9h BRT) — pico de abertura do Discover",
+        "Imagem mínima 1200×628 px, sem texto sobreposto",
+        "Título entre 50–70 caracteres — ideal para o cartão do Discover",
+        "Imagem antes/depois tem CTR 40% maior no Discover",
+        "Mostre ambiente real, não renderização — mais engajamento"
+      ]
+    },
+    {
+      "nicho": "Alfabetização e Ed. Infantil",
+      "nicho_key": "atividades",
+      "prioridade": false,
+      "termo_base": "atividade de alfabetização",
+      "seed": "atividades de alfabetização 1 ano",
+      "score": 78.0,
+      "urgencia": "🔥 Alta",
+      "titulos": {
+        "lista": [
+          "Atividade de alfabetização para imprimir: 20 fichas prontas para usar hoje",
+          "20 atividades de atividade de alfabetização por nível — do mais fácil ao mais avançado",
+          "20 fichas de atividade de alfabetização alinhadas à BNCC (baixe grátis em PDF)"
+        ],
+        "como_fazer": [
+          "Como trabalhar atividade de alfabetização em casa: guia passo a passo para pais e professores",
+          "Atividade de alfabetização: atividades práticas para cada fase do aprendizado",
+          "Como ajudar a criança com dificuldade em atividade de alfabetização: dicas comprovadas em 2026"
+        ],
+        "tendencia": [
+          "Por que atividade de alfabetização está entre as buscas mais quentes de pais e professores",
+          "Atividade de alfabetização em 2026: novos recursos, fichas e o que os especialistas recomendam",
+          "Atividade de alfabetização: o que mudou na abordagem pedagógica e como aplicar hoje"
+        ]
+      },
+      "formato_recomendado": "Lista",
+      "tamanho": "1.800 a 2.500 palavras",
+      "imagem": "Foto real relacionada a 'atividade de alfabetização' — sem texto, alta resolução",
+      "dicas_discover": [
+        "Publique de manhã (7h–9h BRT) — pico de abertura do Discover",
+        "Imagem mínima 1200×628 px, sem texto sobreposto",
+        "Título entre 50–70 caracteres — ideal para o cartão do Discover",
+        "Mencione o ano escolar no título (ex: '1° ano') — filtra tráfego qualificado",
+        "Adicione 'para imprimir' ou 'em PDF' no título — dobra CTR neste nicho"
+      ]
+    },
+    {
+      "nicho": "Matemática e Gestão Escolar",
+      "nicho_key": "educacao",
+      "prioridade": false,
+      "termo_base": "modelo de portfólio educação infantil",
+      "seed": "portfólio educação infantil",
+      "score": 61.0,
+      "urgencia": "⬆️ Média",
+      "titulos": {
+        "lista": [
+          "Modelo de portfólio educação infantil para imprimir: 15 modelos prontos para usar hoje",
+          "15 atividades de modelo de portfólio educação infantil por ano escolar — do 1° ao 5° ano",
+          "15 recursos de modelo de portfólio educação infantil que todo professor precisa ter em 2026"
+        ],
+        "como_fazer": [
+          "Como criar modelo de portfólio educação infantil do zero: modelo completo e editável",
+          "Modelo de portfólio educação infantil: passo a passo para professores e coordenadores",
+          "Tudo sobre modelo de portfólio educação infantil em 2026: modelos, exemplos e como aplicar na prática"
+        ],
+        "tendencia": [
+          "Por que modelo de portfólio educação infantil está entre os materiais mais baixados por educadores",
+          "Modelo de portfólio educação infantil: o recurso que escolas inteiras adotaram em 2026",
+          "Modelo de portfólio educação infantil em 2026: o que mudou e os melhores modelos atualizados"
+        ]
+      },
+      "formato_recomendado": "Lista",
+      "tamanho": "1.800 a 2.500 palavras",
+      "imagem": "Foto real relacionada a 'modelo de portfólio educação infantil' — sem texto, alta resolução",
+      "dicas_discover": [
+        "Publique de manhã (7h–9h BRT) — pico de abertura do Discover",
+        "Imagem mínima 1200×628 px, sem texto sobreposto",
+        "Título entre 50–70 caracteres — ideal para o cartão do Discover",
+        "Para gestão escolar: mencione 'editável' ou 'pronto para preencher' no título — RPM mais alto",
+        "Para matemática: mencione o ano escolar e 'para imprimir' — busca muito específica"
+      ]
+    },
+    {
+      "nicho": "Alfabetização e Ed. Infantil",
+      "nicho_key": "atividades",
+      "prioridade": false,
+      "termo_base": "atividades de alfabetização 3 ano para imprimir",
+      "seed": "atividades de alfabetização 3 ano",
+      "score": 60.0,
+      "urgencia": "⬆️ Média",
+      "titulos": {
+        "lista": [
+          "Atividades de alfabetização 3 ano para imprimir para imprimir: 15 fichas prontas para usar hoje",
+          "15 atividades de atividades de alfabetização 3 ano para imprimir por nível — do mais fácil ao mais avançado",
+          "15 fichas de atividades de alfabetização 3 ano para imprimir alinhadas à BNCC (baixe grátis em PDF)"
+        ],
+        "como_fazer": [
+          "Como trabalhar atividades de alfabetização 3 ano para imprimir em casa: guia passo a passo para pais e professores",
+          "Atividades de alfabetização 3 ano para imprimir: atividades práticas para cada fase do aprendizado",
+          "Como ajudar a criança com dificuldade em atividades de alfabetização 3 ano para imprimir: dicas comprovadas em 2026"
+        ],
+        "tendencia": [
+          "Por que atividades de alfabetização 3 ano para imprimir está entre as buscas mais quentes de pais e professores",
+          "Atividades de alfabetização 3 ano para imprimir em 2026: novos recursos, fichas e o que os especialistas recomendam",
+          "Atividades de alfabetização 3 ano para imprimir: o que mudou na abordagem pedagógica e como aplicar hoje"
+        ]
+      },
+      "formato_recomendado": "Lista",
+      "tamanho": "1.800 a 2.500 palavras",
+      "imagem": "Foto real relacionada a 'atividades de alfabetização 3 ano para imprimir' — sem texto, alta resolução",
+      "dicas_discover": [
+        "Publique de manhã (7h–9h BRT) — pico de abertura do Discover",
+        "Imagem mínima 1200×628 px, sem texto sobreposto",
+        "Título entre 50–70 caracteres — ideal para o cartão do Discover",
+        "Mencione o ano escolar no título (ex: '1° ano') — filtra tráfego qualificado",
+        "Adicione 'para imprimir' ou 'em PDF' no título — dobra CTR neste nicho"
+      ]
+    },
+    {
+      "nicho": "Pet",
+      "nicho_key": "pet",
+      "prioridade": false,
+      "termo_base": "suplemento para cachorro engordar",
+      "seed": "suplemento para cachorro",
+      "score": 60.0,
+      "urgencia": "⬆️ Média",
+      "titulos": {
+        "lista": [
+          "15 sinais de que seu cachorro precisa de suplemento para cachorro engordar",
+          "15 benefícios de suplemento para cachorro engordar que todo tutor deveria conhecer",
+          "15 dúvidas sobre suplemento para cachorro engordar respondidas por veterinários"
+        ],
+        "como_fazer": [
+          "Como usar suplemento para cachorro engordar no seu cachorro: guia completo para tutores",
+          "Suplemento para cachorro engordar: o que é, para que serve e como escolher o melhor",
+          "Tudo sobre suplemento para cachorro engordar: dosagem, benefícios e cuidados em 2026"
+        ],
+        "tendencia": [
+          "Por que suplemento para cachorro engordar está entre as buscas mais quentes de tutores de pets",
+          "Suplemento para cachorro engordar: o que os veterinários estão recomendando em 2026",
+          "Suplemento para cachorro engordar em alta: como isso pode transformar a saúde do seu cachorro"
+        ]
+      },
+      "formato_recomendado": "Lista",
+      "tamanho": "1.800 a 2.500 palavras",
+      "imagem": "Foto real relacionada a 'suplemento para cachorro engordar' — sem texto, alta resolução",
+      "dicas_discover": [
+        "Publique de manhã (7h–9h BRT) — pico de abertura do Discover",
+        "Imagem mínima 1200×628 px, sem texto sobreposto",
+        "Título entre 50–70 caracteres — ideal para o cartão do Discover",
+        "Foto de cachorro real (não ilustração) aumenta CTR significativamente",
+        "Mencione raça ou porte no título quando possível — aumenta clique qualificado"
+      ]
+    },
+    {
+      "nicho": "Pet",
+      "nicho_key": "pet",
+      "prioridade": false,
+      "termo_base": "cachorro perdendo pelo o que fazer",
+      "seed": "cachorro perdendo pelo",
+      "score": 60.0,
+      "urgencia": "⬆️ Média",
+      "titulos": {
+        "lista": [
+          "15 sinais de que seu cachorro precisa de cachorro perdendo pelo o que fazer",
+          "15 benefícios de cachorro perdendo pelo o que fazer que todo tutor deveria conhecer",
+          "15 dúvidas sobre cachorro perdendo pelo o que fazer respondidas por veterinários"
+        ],
+        "como_fazer": [
+          "Como usar cachorro perdendo pelo o que fazer no seu cachorro: guia completo para tutores",
+          "Cachorro perdendo pelo o que fazer: o que é, para que serve e como escolher o melhor",
+          "Tudo sobre cachorro perdendo pelo o que fazer: dosagem, benefícios e cuidados em 2026"
+        ],
+        "tendencia": [
+          "Por que cachorro perdendo pelo o que fazer está entre as buscas mais quentes de tutores de pets",
+          "Cachorro perdendo pelo o que fazer: o que os veterinários estão recomendando em 2026",
+          "Cachorro perdendo pelo o que fazer em alta: como isso pode transformar a saúde do seu cachorro"
+        ]
+      },
+      "formato_recomendado": "Lista",
+      "tamanho": "1.800 a 2.500 palavras",
+      "imagem": "Foto real relacionada a 'cachorro perdendo pelo o que fazer' — sem texto, alta resolução",
+      "dicas_discover": [
+        "Publique de manhã (7h–9h BRT) — pico de abertura do Discover",
+        "Imagem mínima 1200×628 px, sem texto sobreposto",
+        "Título entre 50–70 caracteres — ideal para o cartão do Discover",
+        "Foto de cachorro real (não ilustração) aumenta CTR significativamente",
+        "Mencione raça ou porte no título quando possível — aumenta clique qualificado"
+      ]
+    },
+    {
+      "nicho": "Matemática e Gestão Escolar",
+      "nicho_key": "educacao",
+      "prioridade": false,
+      "termo_base": "atividades de matemática 4 ano para imprimir com gabarito",
+      "seed": "atividades de matemática 4 ano para imprimir",
+      "score": 60.0,
+      "urgencia": "⬆️ Média",
+      "titulos": {
+        "lista": [
+          "Atividades de matemática 4 ano para imprimir com gabarito para imprimir: 15 modelos prontos para usar hoje",
+          "15 atividades de atividades de matemática 4 ano para imprimir com gabarito por ano escolar — do 1° ao 5° ano",
+          "15 recursos de atividades de matemática 4 ano para imprimir com gabarito que todo professor precisa ter em 2026"
+        ],
+        "como_fazer": [
+          "Como criar atividades de matemática 4 ano para imprimir com gabarito do zero: modelo completo e editável",
+          "Atividades de matemática 4 ano para imprimir com gabarito: passo a passo para professores e coordenadores",
+          "Tudo sobre atividades de matemática 4 ano para imprimir com gabarito em 2026: modelos, exemplos e como aplicar na prática"
+        ],
+        "tendencia": [
+          "Por que atividades de matemática 4 ano para imprimir com gabarito está entre os materiais mais baixados por educadores",
+          "Atividades de matemática 4 ano para imprimir com gabarito: o recurso que escolas inteiras adotaram em 2026",
+          "Atividades de matemática 4 ano para imprimir com gabarito em 2026: o que mudou e os melhores modelos atualizados"
+        ]
+      },
+      "formato_recomendado": "Lista",
+      "tamanho": "1.800 a 2.500 palavras",
+      "imagem": "Foto real relacionada a 'atividades de matemática 4 ano para imprimir com gabarito' — sem texto, alta resolução",
+      "dicas_discover": [
+        "Publique de manhã (7h–9h BRT) — pico de abertura do Discover",
+        "Imagem mínima 1200×628 px, sem texto sobreposto",
+        "Título entre 50–70 caracteres — ideal para o cartão do Discover",
+        "Para gestão escolar: mencione 'editável' ou 'pronto para preencher' no título — RPM mais alto",
+        "Para matemática: mencione o ano escolar e 'para imprimir' — busca muito específica"
+      ]
+    },
+    {
+      "nicho": "Desenvolvimento Infantil",
+      "nicho_key": "desenvolvimento",
+      "prioridade": false,
+      "termo_base": "fonoaudiologia infantil porto alegre",
+      "seed": "fonoaudiologia infantil",
+      "score": 60.0,
+      "urgencia": "⬆️ Média",
+      "titulos": {
+        "lista": [
+          "15 sinais de fonoaudiologia infantil porto alegre que todo pai precisa conhecer",
+          "15 atividades para estimular fonoaudiologia infantil porto alegre em casa (sem precisar de terapeuta)",
+          "15 formas de ajudar seu filho com fonoaudiologia infantil porto alegre a partir de hoje"
+        ],
+        "como_fazer": [
+          "Como ajudar seu filho com fonoaudiologia infantil porto alegre: guia completo para pais",
+          "Fonoaudiologia infantil porto alegre: o que é, como identificar e o que fazer em 2026",
+          "Como estimular fonoaudiologia infantil porto alegre no seu filho: passo a passo para pais"
+        ],
+        "tendencia": [
+          "Por que cada vez mais pais estão buscando sobre fonoaudiologia infantil porto alegre",
+          "Fonoaudiologia infantil porto alegre: o que as pesquisas mais recentes dizem em 2026",
+          "Fonoaudiologia infantil porto alegre em 2026: novas descobertas e como isso afeta seu filho"
+        ]
+      },
+      "formato_recomendado": "Lista",
+      "tamanho": "1.800 a 2.500 palavras",
+      "imagem": "Foto real relacionada a 'fonoaudiologia infantil porto alegre' — sem texto, alta resolução",
+      "dicas_discover": [
+        "Publique de manhã (7h–9h BRT) — pico de abertura do Discover",
+        "Imagem mínima 1200×628 px, sem texto sobreposto",
+        "Título entre 50–70 caracteres — ideal para o cartão do Discover",
+        "Foto real de pai/mãe com filho tem CTR maior que ilustração",
+        "Mencione a faixa etária no título — pais buscam por idade específica do filho"
+      ]
+    },
+    {
+      "nicho": "Alfabetização e Ed. Infantil",
+      "nicho_key": "atividades",
+      "prioridade": false,
+      "termo_base": "alfabeto para imprimir",
+      "seed": "alfabeto para imprimir",
+      "score": 58.8,
+      "urgencia": "⬆️ Média",
+      "titulos": {
+        "lista": [
+          "Alfabeto para imprimir para imprimir: 15 fichas prontas para usar hoje",
+          "15 atividades de alfabeto para imprimir por nível — do mais fácil ao mais avançado",
+          "15 fichas de alfabeto para imprimir alinhadas à BNCC (baixe grátis em PDF)"
+        ],
+        "como_fazer": [
+          "Como trabalhar alfabeto para imprimir em casa: guia passo a passo para pais e professores",
+          "Alfabeto para imprimir: atividades práticas para cada fase do aprendizado",
+          "Como ajudar a criança com dificuldade em alfabeto para imprimir: dicas comprovadas em 2026"
+        ],
+        "tendencia": [
+          "Por que alfabeto para imprimir está entre as buscas mais quentes de pais e professores",
+          "Alfabeto para imprimir em 2026: novos recursos, fichas e o que os especialistas recomendam",
+          "Alfabeto para imprimir: o que mudou na abordagem pedagógica e como aplicar hoje"
+        ]
+      },
+      "formato_recomendado": "Lista",
+      "tamanho": "1.800 a 2.500 palavras",
+      "imagem": "Foto real relacionada a 'alfabeto para imprimir' — sem texto, alta resolução",
+      "dicas_discover": [
+        "Publique de manhã (7h–9h BRT) — pico de abertura do Discover",
+        "Imagem mínima 1200×628 px, sem texto sobreposto",
+        "Título entre 50–70 caracteres — ideal para o cartão do Discover",
+        "Mencione o ano escolar no título (ex: '1° ano') — filtra tráfego qualificado",
+        "Adicione 'para imprimir' ou 'em PDF' no título — dobra CTR neste nicho"
+      ]
+    },
+    {
+      "nicho": "Alfabetização e Ed. Infantil",
+      "nicho_key": "atividades",
+      "prioridade": false,
+      "termo_base": "caderno de caligrafia",
+      "seed": "caligrafia para imprimir",
+      "score": 52.0,
+      "urgencia": "⬆️ Média",
+      "titulos": {
+        "lista": [
+          "Caderno de caligrafia para imprimir: 15 fichas prontas para usar hoje",
+          "15 atividades de caderno de caligrafia por nível — do mais fácil ao mais avançado",
+          "15 fichas de caderno de caligrafia alinhadas à BNCC (baixe grátis em PDF)"
+        ],
+        "como_fazer": [
+          "Como trabalhar caderno de caligrafia em casa: guia passo a passo para pais e professores",
+          "Caderno de caligrafia: atividades práticas para cada fase do aprendizado",
+          "Como ajudar a criança com dificuldade em caderno de caligrafia: dicas comprovadas em 2026"
+        ],
+        "tendencia": [
+          "Por que caderno de caligrafia está entre as buscas mais quentes de pais e professores",
+          "Caderno de caligrafia em 2026: novos recursos, fichas e o que os especialistas recomendam",
+          "Caderno de caligrafia: o que mudou na abordagem pedagógica e como aplicar hoje"
+        ]
+      },
+      "formato_recomendado": "Lista",
+      "tamanho": "1.800 a 2.500 palavras",
+      "imagem": "Foto real relacionada a 'caderno de caligrafia' — sem texto, alta resolução",
+      "dicas_discover": [
+        "Publique de manhã (7h–9h BRT) — pico de abertura do Discover",
+        "Imagem mínima 1200×628 px, sem texto sobreposto",
+        "Título entre 50–70 caracteres — ideal para o cartão do Discover",
+        "Mencione o ano escolar no título (ex: '1° ano') — filtra tráfego qualificado",
+        "Adicione 'para imprimir' ou 'em PDF' no título — dobra CTR neste nicho"
+      ]
+    },
+    {
+      "nicho": "Desenvolvimento Infantil",
+      "nicho_key": "desenvolvimento",
+      "prioridade": false,
+      "termo_base": "como brincar com bebê",
+      "seed": "como brincar com bebê",
+      "score": 33.7,
+      "urgencia": "⬆️ Média",
+      "titulos": {
+        "lista": [
+          "15 sinais de como brincar com bebê que todo pai precisa conhecer",
+          "15 atividades para estimular como brincar com bebê em casa (sem precisar de terapeuta)",
+          "15 formas de ajudar seu filho com como brincar com bebê a partir de hoje"
+        ],
+        "como_fazer": [
+          "Como ajudar seu filho com como brincar com bebê: guia completo para pais",
+          "Como brincar com bebê: o que é, como identificar e o que fazer em 2026",
+          "Como estimular como brincar com bebê no seu filho: passo a passo para pais"
+        ],
+        "tendencia": [
+          "Por que cada vez mais pais estão buscando sobre como brincar com bebê",
+          "Como brincar com bebê: o que as pesquisas mais recentes dizem em 2026",
+          "Como brincar com bebê em 2026: novas descobertas e como isso afeta seu filho"
+        ]
+      },
+      "formato_recomendado": "Como fazer",
+      "tamanho": "1.800 a 2.500 palavras",
+      "imagem": "Foto real relacionada a 'como brincar com bebê' — sem texto, alta resolução",
+      "dicas_discover": [
+        "Publique de manhã (7h–9h BRT) — pico de abertura do Discover",
+        "Imagem mínima 1200×628 px, sem texto sobreposto",
+        "Título entre 50–70 caracteres — ideal para o cartão do Discover",
+        "Foto real de pai/mãe com filho tem CTR maior que ilustração",
+        "Mencione a faixa etária no título — pais buscam por idade específica do filho"
+      ]
+    },
+    {
+      "nicho": "Matemática e Gestão Escolar",
+      "nicho_key": "educacao",
+      "prioridade": false,
+      "termo_base": "plano de aula bncc educação infantil",
+      "seed": "plano de aula bncc educação infantil",
+      "score": 30.5,
+      "urgencia": "⬆️ Média",
+      "titulos": {
+        "lista": [
+          "Plano de aula bncc educação infantil para imprimir: 15 modelos prontos para usar hoje",
+          "15 atividades de plano de aula bncc educação infantil por ano escolar — do 1° ao 5° ano",
+          "15 recursos de plano de aula bncc educação infantil que todo professor precisa ter em 2026"
+        ],
+        "como_fazer": [
+          "Como criar plano de aula bncc educação infantil do zero: modelo completo e editável",
+          "Plano de aula bncc educação infantil: passo a passo para professores e coordenadores",
+          "Tudo sobre plano de aula bncc educação infantil em 2026: modelos, exemplos e como aplicar na prática"
+        ],
+        "tendencia": [
+          "Por que plano de aula bncc educação infantil está entre os materiais mais baixados por educadores",
+          "Plano de aula bncc educação infantil: o recurso que escolas inteiras adotaram em 2026",
+          "Plano de aula bncc educação infantil em 2026: o que mudou e os melhores modelos atualizados"
+        ]
+      },
+      "formato_recomendado": "Como fazer",
+      "tamanho": "1.800 a 2.500 palavras",
+      "imagem": "Foto real relacionada a 'plano de aula bncc educação infantil' — sem texto, alta resolução",
+      "dicas_discover": [
+        "Publique de manhã (7h–9h BRT) — pico de abertura do Discover",
+        "Imagem mínima 1200×628 px, sem texto sobreposto",
+        "Título entre 50–70 caracteres — ideal para o cartão do Discover",
+        "Para gestão escolar: mencione 'editável' ou 'pronto para preencher' no título — RPM mais alto",
+        "Para matemática: mencione o ano escolar e 'para imprimir' — busca muito específica"
+      ]
+    },
+    {
+      "nicho": "Concursos e Formação Docente",
+      "nicho_key": "concursos",
+      "prioridade": false,
+      "termo_base": "processo seletivo professor 2026",
+      "seed": "processo seletivo professor 2026",
+      "score": 30.1,
+      "urgencia": "⬆️ Média",
+      "titulos": {
+        "lista": [
+          "15 concursos para professores com inscrições abertas em 2026",
+          "15 dicas para passar na prova didática de concurso público",
+          "15 editais de concurso professor que você não pode perder em 2026"
+        ],
+        "como_fazer": [
+          "Como montar plano de aula para concurso público: modelo completo 2026",
+          "Processo seletivo professor 2026: como se preparar e o que cai na prova em 2026",
+          "Como se inscrever em concurso para professor: passo a passo completo"
+        ],
+        "tendencia": [
+          "Por que o concurso de professor em processo seletivo professor 2026 está movimentando educadores em 2026",
+          "Processo seletivo professor 2026: edital aberto e o que você precisa saber antes de se inscrever",
+          "Processo seletivo professor 2026 em 2026: vagas, salário e como se preparar em tempo recorde"
+        ]
+      },
+      "formato_recomendado": "Como fazer",
+      "tamanho": "1.800 a 2.500 palavras",
+      "imagem": "Foto real relacionada a 'processo seletivo professor 2026' — sem texto, alta resolução",
+      "dicas_discover": [
+        "Publique de manhã (7h–9h BRT) — pico de abertura do Discover",
+        "Imagem mínima 1200×628 px, sem texto sobreposto",
+        "Título entre 50–70 caracteres — ideal para o cartão do Discover",
+        "Mencione o estado ou cidade no título quando houver edital específico aberto",
+        "Inclua o ano no título — candidatos buscam informação atualizada",
+        "Artigos sobre prova didática têm RPM alto (anunciante = curso preparatório)"
+      ]
+    },
+    {
+      "nicho": "Desenvolvimento Infantil",
+      "nicho_key": "desenvolvimento",
+      "prioridade": false,
+      "termo_base": "desenvolvimento da linguagem infantil",
+      "seed": "desenvolvimento da linguagem infantil",
+      "score": 29.1,
+      "urgencia": "📈 Normal",
+      "titulos": {
+        "lista": [
+          "10 sinais de desenvolvimento da linguagem infantil que todo pai precisa conhecer",
+          "10 atividades para estimular desenvolvimento da linguagem infantil em casa (sem precisar de terapeuta)",
+          "10 formas de ajudar seu filho com desenvolvimento da linguagem infantil a partir de hoje"
+        ],
+        "como_fazer": [
+          "Como ajudar seu filho com desenvolvimento da linguagem infantil: guia completo para pais",
+          "Desenvolvimento da linguagem infantil: o que é, como identificar e o que fazer em 2026",
+          "Como estimular desenvolvimento da linguagem infantil no seu filho: passo a passo para pais"
+        ],
+        "tendencia": [
+          "Por que cada vez mais pais estão buscando sobre desenvolvimento da linguagem infantil",
+          "Desenvolvimento da linguagem infantil: o que as pesquisas mais recentes dizem em 2026",
+          "Desenvolvimento da linguagem infantil em 2026: novas descobertas e como isso afeta seu filho"
+        ]
+      },
+      "formato_recomendado": "Como fazer",
+      "tamanho": "1.800 a 2.500 palavras",
+      "imagem": "Foto real relacionada a 'desenvolvimento da linguagem infantil' — sem texto, alta resolução",
+      "dicas_discover": [
+        "Publique de manhã (7h–9h BRT) — pico de abertura do Discover",
+        "Imagem mínima 1200×628 px, sem texto sobreposto",
+        "Título entre 50–70 caracteres — ideal para o cartão do Discover",
+        "Foto real de pai/mãe com filho tem CTR maior que ilustração",
+        "Mencione a faixa etária no título — pais buscam por idade específica do filho"
+      ]
+    },
+    {
+      "nicho": "Matemática e Gestão Escolar",
+      "nicho_key": "educacao",
+      "prioridade": false,
+      "termo_base": "relatório descritivo do aluno",
+      "seed": "relatório descritivo do aluno",
+      "score": 21.0,
+      "urgencia": "📈 Normal",
+      "titulos": {
+        "lista": [
+          "Relatório descritivo do aluno para imprimir: 10 modelos prontos para usar hoje",
+          "10 atividades de relatório descritivo do aluno por ano escolar — do 1° ao 5° ano",
+          "10 recursos de relatório descritivo do aluno que todo professor precisa ter em 2026"
+        ],
+        "como_fazer": [
+          "Como criar relatório descritivo do aluno do zero: modelo completo e editável",
+          "Relatório descritivo do aluno: passo a passo para professores e coordenadores",
+          "Tudo sobre relatório descritivo do aluno em 2026: modelos, exemplos e como aplicar na prática"
+        ],
+        "tendencia": [
+          "Por que relatório descritivo do aluno está entre os materiais mais baixados por educadores",
+          "Relatório descritivo do aluno: o recurso que escolas inteiras adotaram em 2026",
+          "Relatório descritivo do aluno em 2026: o que mudou e os melhores modelos atualizados"
+        ]
+      },
+      "formato_recomendado": "Como fazer",
+      "tamanho": "1.800 a 2.500 palavras",
+      "imagem": "Foto real relacionada a 'relatório descritivo do aluno' — sem texto, alta resolução",
+      "dicas_discover": [
+        "Publique de manhã (7h–9h BRT) — pico de abertura do Discover",
+        "Imagem mínima 1200×628 px, sem texto sobreposto",
+        "Título entre 50–70 caracteres — ideal para o cartão do Discover",
+        "Para gestão escolar: mencione 'editável' ou 'pronto para preencher' no título — RPM mais alto",
+        "Para matemática: mencione o ano escolar e 'para imprimir' — busca muito específica"
+      ]
+    },
+    {
+      "nicho": "Desenvolvimento Infantil",
+      "nicho_key": "desenvolvimento",
+      "prioridade": false,
+      "termo_base": "atraso na fala",
+      "seed": "atraso na fala",
+      "score": 21.0,
+      "urgencia": "📈 Normal",
+      "titulos": {
+        "lista": [
+          "10 sinais de atraso na fala que todo pai precisa conhecer",
+          "10 atividades para estimular atraso na fala em casa (sem precisar de terapeuta)",
+          "10 formas de ajudar seu filho com atraso na fala a partir de hoje"
+        ],
+        "como_fazer": [
+          "Como ajudar seu filho com atraso na fala: guia completo para pais",
+          "Atraso na fala: o que é, como identificar e o que fazer em 2026",
+          "Como estimular atraso na fala no seu filho: passo a passo para pais"
+        ],
+        "tendencia": [
+          "Por que cada vez mais pais estão buscando sobre atraso na fala",
+          "Atraso na fala: o que as pesquisas mais recentes dizem em 2026",
+          "Atraso na fala em 2026: novas descobertas e como isso afeta seu filho"
+        ]
+      },
+      "formato_recomendado": "Como fazer",
+      "tamanho": "1.800 a 2.500 palavras",
+      "imagem": "Foto real relacionada a 'atraso na fala' — sem texto, alta resolução",
+      "dicas_discover": [
+        "Publique de manhã (7h–9h BRT) — pico de abertura do Discover",
+        "Imagem mínima 1200×628 px, sem texto sobreposto",
+        "Título entre 50–70 caracteres — ideal para o cartão do Discover",
+        "Foto real de pai/mãe com filho tem CTR maior que ilustração",
+        "Mencione a faixa etária no título — pais buscam por idade específica do filho"
+      ]
+    },
+    {
+      "nicho": "Matemática e Gestão Escolar",
+      "nicho_key": "educacao",
+      "prioridade": false,
+      "termo_base": "atividades de história para imprimir",
+      "seed": "atividades de história para imprimir",
+      "score": 19.2,
+      "urgencia": "📈 Normal",
+      "titulos": {
+        "lista": [
+          "Atividades de história para imprimir para imprimir: 10 modelos prontos para usar hoje",
+          "10 atividades de atividades de história para imprimir por ano escolar — do 1° ao 5° ano",
+          "10 recursos de atividades de história para imprimir que todo professor precisa ter em 2026"
+        ],
+        "como_fazer": [
+          "Como criar atividades de história para imprimir do zero: modelo completo e editável",
+          "Atividades de história para imprimir: passo a passo para professores e coordenadores",
+          "Tudo sobre atividades de história para imprimir em 2026: modelos, exemplos e como aplicar na prática"
+        ],
+        "tendencia": [
+          "Por que atividades de história para imprimir está entre os materiais mais baixados por educadores",
+          "Atividades de história para imprimir: o recurso que escolas inteiras adotaram em 2026",
+          "Atividades de história para imprimir em 2026: o que mudou e os melhores modelos atualizados"
+        ]
+      },
+      "formato_recomendado": "Como fazer",
+      "tamanho": "1.800 a 2.500 palavras",
+      "imagem": "Foto real relacionada a 'atividades de história para imprimir' — sem texto, alta resolução",
+      "dicas_discover": [
+        "Publique de manhã (7h–9h BRT) — pico de abertura do Discover",
+        "Imagem mínima 1200×628 px, sem texto sobreposto",
+        "Título entre 50–70 caracteres — ideal para o cartão do Discover",
+        "Para gestão escolar: mencione 'editável' ou 'pronto para preencher' no título — RPM mais alto",
+        "Para matemática: mencione o ano escolar e 'para imprimir' — busca muito específica"
+      ]
+    },
+    {
+      "nicho": "Pet",
+      "nicho_key": "pet",
+      "prioridade": false,
+      "termo_base": "proteína para cachorro",
+      "seed": "proteína para cachorro",
+      "score": 16.8,
+      "urgencia": "📈 Normal",
+      "titulos": {
+        "lista": [
+          "10 sinais de que seu cachorro precisa de proteína para cachorro",
+          "10 benefícios de proteína para cachorro que todo tutor deveria conhecer",
+          "10 dúvidas sobre proteína para cachorro respondidas por veterinários"
+        ],
+        "como_fazer": [
+          "Como usar proteína para cachorro no seu cachorro: guia completo para tutores",
+          "Proteína para cachorro: o que é, para que serve e como escolher o melhor",
+          "Tudo sobre proteína para cachorro: dosagem, benefícios e cuidados em 2026"
+        ],
+        "tendencia": [
+          "Por que proteína para cachorro está entre as buscas mais quentes de tutores de pets",
+          "Proteína para cachorro: o que os veterinários estão recomendando em 2026",
+          "Proteína para cachorro em alta: como isso pode transformar a saúde do seu cachorro"
+        ]
+      },
+      "formato_recomendado": "Como fazer",
+      "tamanho": "1.800 a 2.500 palavras",
+      "imagem": "Foto real relacionada a 'proteína para cachorro' — sem texto, alta resolução",
+      "dicas_discover": [
+        "Publique de manhã (7h–9h BRT) — pico de abertura do Discover",
+        "Imagem mínima 1200×628 px, sem texto sobreposto",
+        "Título entre 50–70 caracteres — ideal para o cartão do Discover",
+        "Foto de cachorro real (não ilustração) aumenta CTR significativamente",
+        "Mencione raça ou porte no título quando possível — aumenta clique qualificado"
+      ]
+    },
+    {
+      "nicho": "Concursos e Formação Docente",
+      "nicho_key": "concursos",
+      "prioridade": false,
+      "termo_base": "concurso professor municipal 2026",
+      "seed": "concurso professor municipal 2026",
+      "score": 15.2,
+      "urgencia": "📈 Normal",
+      "titulos": {
+        "lista": [
+          "10 concursos para professores com inscrições abertas em 2026",
+          "10 dicas para passar na prova didática de concurso público",
+          "10 editais de concurso professor que você não pode perder em 2026"
+        ],
+        "como_fazer": [
+          "Como montar plano de aula para concurso público: modelo completo 2026",
+          "Concurso professor municipal 2026: como se preparar e o que cai na prova em 2026",
+          "Como se inscrever em concurso para professor: passo a passo completo"
+        ],
+        "tendencia": [
+          "Por que o concurso de professor em concurso professor municipal 2026 está movimentando educadores em 2026",
+          "Concurso professor municipal 2026: edital aberto e o que você precisa saber antes de se inscrever",
+          "Concurso professor municipal 2026 em 2026: vagas, salário e como se preparar em tempo recorde"
+        ]
+      },
+      "formato_recomendado": "Como fazer",
+      "tamanho": "1.800 a 2.500 palavras",
+      "imagem": "Foto real relacionada a 'concurso professor municipal 2026' — sem texto, alta resolução",
+      "dicas_discover": [
+        "Publique de manhã (7h–9h BRT) — pico de abertura do Discover",
+        "Imagem mínima 1200×628 px, sem texto sobreposto",
+        "Título entre 50–70 caracteres — ideal para o cartão do Discover",
+        "Mencione o estado ou cidade no título quando houver edital específico aberto",
+        "Inclua o ano no título — candidatos buscam informação atualizada",
+        "Artigos sobre prova didática têm RPM alto (anunciante = curso preparatório)"
+      ]
+    },
+    {
+      "nicho": "Alfabetização e Ed. Infantil",
+      "nicho_key": "atividades",
+      "prioridade": false,
+      "termo_base": "método fônico atividades para imprimir",
+      "seed": "método fônico atividades para imprimir",
+      "score": 15.0,
+      "urgencia": "📈 Normal",
+      "titulos": {
+        "lista": [
+          "Método fônico atividades para imprimir para imprimir: 10 fichas prontas para usar hoje",
+          "10 atividades de método fônico atividades para imprimir por nível — do mais fácil ao mais avançado",
+          "10 fichas de método fônico atividades para imprimir alinhadas à BNCC (baixe grátis em PDF)"
+        ],
+        "como_fazer": [
+          "Como trabalhar método fônico atividades para imprimir em casa: guia passo a passo para pais e professores",
+          "Método fônico atividades para imprimir: atividades práticas para cada fase do aprendizado",
+          "Como ajudar a criança com dificuldade em método fônico atividades para imprimir: dicas comprovadas em 2026"
+        ],
+        "tendencia": [
+          "Por que método fônico atividades para imprimir está entre as buscas mais quentes de pais e professores",
+          "Método fônico atividades para imprimir em 2026: novos recursos, fichas e o que os especialistas recomendam",
+          "Método fônico atividades para imprimir: o que mudou na abordagem pedagógica e como aplicar hoje"
+        ]
+      },
+      "formato_recomendado": "Como fazer",
+      "tamanho": "1.800 a 2.500 palavras",
+      "imagem": "Foto real relacionada a 'método fônico atividades para imprimir' — sem texto, alta resolução",
+      "dicas_discover": [
+        "Publique de manhã (7h–9h BRT) — pico de abertura do Discover",
+        "Imagem mínima 1200×628 px, sem texto sobreposto",
+        "Título entre 50–70 caracteres — ideal para o cartão do Discover",
+        "Mencione o ano escolar no título (ex: '1° ano') — filtra tráfego qualificado",
+        "Adicione 'para imprimir' ou 'em PDF' no título — dobra CTR neste nicho"
+      ]
+    },
+    {
+      "nicho": "Concursos e Formação Docente",
+      "nicho_key": "concursos",
+      "prioridade": false,
+      "termo_base": "curso de especialização em educação infantil",
+      "seed": "curso de especialização em educação infantil",
+      "score": 15.0,
+      "urgencia": "📈 Normal",
+      "titulos": {
+        "lista": [
+          "10 concursos para professores com inscrições abertas em 2026",
+          "10 dicas para passar na prova didática de concurso público",
+          "10 editais de concurso professor que você não pode perder em 2026"
+        ],
+        "como_fazer": [
+          "Como montar plano de aula para concurso público: modelo completo 2026",
+          "Curso de especialização em educação infantil: como se preparar e o que cai na prova em 2026",
+          "Como se inscrever em concurso para professor: passo a passo completo"
+        ],
+        "tendencia": [
+          "Por que o concurso de professor em curso de especialização em educação infantil está movimentando educadores em 2026",
+          "Curso de especialização em educação infantil: edital aberto e o que você precisa saber antes de se inscrever",
+          "Curso de especialização em educação infantil em 2026: vagas, salário e como se preparar em tempo recorde"
+        ]
+      },
+      "formato_recomendado": "Como fazer",
+      "tamanho": "1.800 a 2.500 palavras",
+      "imagem": "Foto real relacionada a 'curso de especialização em educação infantil' — sem texto, alta resolução",
+      "dicas_discover": [
+        "Publique de manhã (7h–9h BRT) — pico de abertura do Discover",
+        "Imagem mínima 1200×628 px, sem texto sobreposto",
+        "Título entre 50–70 caracteres — ideal para o cartão do Discover",
+        "Mencione o estado ou cidade no título quando houver edital específico aberto",
+        "Inclua o ano no título — candidatos buscam informação atualizada",
+        "Artigos sobre prova didática têm RPM alto (anunciante = curso preparatório)"
+      ]
+    },
+    {
+      "nicho": "Concursos e Formação Docente",
+      "nicho_key": "concursos",
+      "prioridade": false,
+      "termo_base": "curso livre para professores online",
+      "seed": "curso livre para professores online",
+      "score": 15.0,
+      "urgencia": "📈 Normal",
+      "titulos": {
+        "lista": [
+          "10 concursos para professores com inscrições abertas em 2026",
+          "10 dicas para passar na prova didática de concurso público",
+          "10 editais de concurso professor que você não pode perder em 2026"
+        ],
+        "como_fazer": [
+          "Como montar plano de aula para concurso público: modelo completo 2026",
+          "Curso livre para professores online: como se preparar e o que cai na prova em 2026",
+          "Como se inscrever em concurso para professor: passo a passo completo"
+        ],
+        "tendencia": [
+          "Por que o concurso de professor em curso livre para professores online está movimentando educadores em 2026",
+          "Curso livre para professores online: edital aberto e o que você precisa saber antes de se inscrever",
+          "Curso livre para professores online em 2026: vagas, salário e como se preparar em tempo recorde"
+        ]
+      },
+      "formato_recomendado": "Como fazer",
+      "tamanho": "1.800 a 2.500 palavras",
+      "imagem": "Foto real relacionada a 'curso livre para professores online' — sem texto, alta resolução",
+      "dicas_discover": [
+        "Publique de manhã (7h–9h BRT) — pico de abertura do Discover",
+        "Imagem mínima 1200×628 px, sem texto sobreposto",
+        "Título entre 50–70 caracteres — ideal para o cartão do Discover",
+        "Mencione o estado ou cidade no título quando houver edital específico aberto",
+        "Inclua o ano no título — candidatos buscam informação atualizada",
+        "Artigos sobre prova didática têm RPM alto (anunciante = curso preparatório)"
+      ]
+    }
+  ]
+}
